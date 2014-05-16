@@ -1,4 +1,4 @@
-# Support-Request-Guidelines
+# Support Request Guidelines
 
 ## Known problems
 
