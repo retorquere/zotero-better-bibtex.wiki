@@ -15,7 +15,7 @@ This extension aims to make Zotero effective for us LaTeX holdouts. It adds the 
 
 ## Configuration
 
-The Better BibTeX configuration pane can be found under the regular Zotero preferences pane, tab 'Better Bib(La)TeX'.
+The Better BibTeX [[configuration pane|Customized Exports]] can be found under the regular Zotero preferences pane, tab 'Better Bib(La)TeX'.
 
 # Installation (one-time)
 

@@ -29,12 +29,12 @@ If you submit an issue report,
 * Do not hijack existing issues. You can chime in on existing issues if you're close to certain it is the same problem,
   otherwise, open a new issue. I rather have duplicate issues than issues I cannot close because they are in fact two or
   more issues.
-* If your problem pertains to importing bibTeX files, you *must* put up a sample for me to reproduce the issue with.
+* If your problem pertains to importing BibTeX files, you *must* put up a sample for me to reproduce the issue with.
   *Do not* paste the sample in the issue, as the issue tracker will format it into oblivioin. Instead, choose one of
   these two options:
   * Post an URL in the issue where I can download your sample, or
   * Put the sample in a [gist](https://gist.github.com/) and post the URL of the gist into the issue
-* If your problem pertains to exporting bibTeX files, you *must* put up a sample for me to reproduce the issue with, in
+* If your problem pertains to exporting BibTeX files, you *must* put up a sample for me to reproduce the issue with, in
   CSL-JSON format (Zotero can do CSL-JSON export). For making the sample available to me: see 'import issues' in the
   point directly above.
 * If your problem pertains to BBT interfering with other plugins, and this interference has something to do with
