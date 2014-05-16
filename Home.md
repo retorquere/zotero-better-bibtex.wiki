@@ -17,7 +17,7 @@ This extension aims to make Zotero effective for us LaTeX holdouts. It adds the 
 
 After installation, the plugin will auto-update to newer releases. Install by downloading the [latest
 version](https://raw.github.com/ReichenHack/zotero-better-bibtex/master/zotero-better-bibtex-0.5.14.xpi) (**0.5.14**, released
-on 2014-05-15 12:37). If you are not prompted with a Firefox installation dialog then double-click the downloaded xpi; Firefox ought to start and present you with the installation dialog.
+on 2014-05-16 10:06). If you are not prompted with a Firefox installation dialog then double-click the downloaded xpi; Firefox ought to start and present you with the installation dialog.
 
 For standalone Zotero, do the following:
 
