@@ -5,13 +5,13 @@ This extension aims to make Zotero effective for us LaTeX holdouts. It adds the 
 * **Converts from/to HTML/LaTeX**: Currently supports i/\emph/\textit, b/\textbf, sup/\_{...} and sub/^{...}; more can
   be added on request. Finally add italics and super/supscript to your titles! The plugin contains a comprehensive list
   of LaTeX constructs, so stuff like \"{o} or \"o will be converted to their unicode equivalents on import.
-* Integration with [[Report Customizer|Citation Keys]]
-* Set your own, fixed [[Citation Keys]], generate citation keys from JabRef patterns, drag and drop LaTeX citations, add other custom BibLaTeX fields
-* [[Customized Exports]]
+* Integration with **[[Report Customizer|Citation Keys]]**
+* Set your own, fixed **[[Citation Keys]]**, generate citation keys from JabRef patterns, drag and drop LaTeX citations, add other custom BibLaTeX fields
+* **[[Customized Exports]]**
 * **Jabref groups import/export**: During import, if JabRef explicit (not dynamic) groups are present, collections will
   be created to mirror these. During export, collections will be added to the export as explicit jabref groups.
 * **Fixes date field exports**: export dates like 'forthcoming' as 'forthcoming' instead of empty.
-* [[Pull Export]]
+* **[[Pull Export]]** from the embedded webserver
 
 ## Configuration
 
@@ -21,7 +21,7 @@ The Better BibTeX configuration pane can be found under the regular Zotero prefe
 
 After installation, the plugin will auto-update to newer releases. Install by downloading the [latest
 version](https://raw.github.com/ReichenHack/zotero-better-bibtex/master/zotero-better-bibtex-0.5.14.xpi) (**0.5.14**,
-released on 2014-05-16 10:56). If you are not prompted with a Firefox installation dialog then double-click the
+released on 2014-05-16 10:58). If you are not prompted with a Firefox installation dialog then double-click the
 downloaded xpi; Firefox ought to start and present you with the installation dialog.
 
 For standalone Zotero, do the following:
