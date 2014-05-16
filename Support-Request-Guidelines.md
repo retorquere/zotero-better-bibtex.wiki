@@ -1,6 +1,4 @@
-# Support Request Guidelines
-
-## Known problems
+# Known problems
 
 Before submitting an issue, please make sure this isn't a known problem. Known problems are either already on my radar,
 or there are problems preventing me from implementing a fix. Either way, submitting a bug report will do no good.
@@ -15,7 +13,7 @@ or there are problems preventing me from implementing a fix. Either way, submitt
   you're coming from JabRef, please verify using file-database properties that your bibliography is saved in utf-8
   format before importing.
 
-## Submitting an issue - please read carefully
+# Submitting an issue - please read carefully
 
 My time is extremely limited for a number of very great reasons (you shall have to trust me on this). Because of this, I
 cannot accept bug reports or support requests on anything but the latest version, currently at **0.5.14**.
