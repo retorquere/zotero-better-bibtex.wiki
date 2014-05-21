@@ -6,7 +6,7 @@ or there are problems preventing me from implementing a fix. Either way, submitt
 * **Duplicate keys**: In case you have ambiguous keys (both resolve to Smith2013 for example), drag and drop won't yield
   the same keys as export (which does disambiguate them). You will have to either:
   * Set an explicit cite key for at least one of them, or
-  * Configure your generator to generate non-ambigous keys (see below)
+  * [[Configure your generator|Citation Keys]] to generate non-ambigous keys
 * **You see the BBT translator listed twice**. If you see a duplicate translator for Better BibLaTeX, go to
   "preferences/advanced/files", reset translators and restart.
 * **Odd characters after import**. Zotero doesn't seem to handle importing of non-utf8 files particularly gracefully. If
