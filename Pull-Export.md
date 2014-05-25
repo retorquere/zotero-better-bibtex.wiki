@@ -16,8 +16,8 @@ The format is either 'bibtex' or 'biblatex', and determines the translator used 
 You can add options to the export as URL parameters:
 
 * &exportCharset=&lt;charset&gt;
-* &exportNotes=true
-* &useJournalAbbreviation=true
+* &exportNotes=\[true|false]
+* &useJournalAbbreviation=\[true|false]
 
 Zotero needs to be running and the [[embedded server needs to be enabled|Customized Exports]] for this to work.
 
