@@ -17,7 +17,7 @@ You can add options to the export as URL parameters:
 
 * &exportCharset=&lt;charset&gt;
 * &exportNotes=true
-* &@useJournalAbbreviation=true
+* &useJournalAbbreviation=true
 
 Zotero needs to be running and the [[embedded server needs to be enabled|Customized Exports]] for this to work.
 
