@@ -1,4 +1,4 @@
-# Zotero: Better Bib(La)TeX [![Build Status](https://travis-ci.org/ReichenHack/zotero-better-bibtex.svg?branch=master)](https://travis-ci.org/ReichenHack/zotero-better-bibtex)
+# Zotero: Better Bib(La)TeX [![Build Status](https://travis-ci.org/AllThatIsTheCase/zotero-better-bibtex.svg?branch=master)](https://travis-ci.org/AllThatIsTheCase/zotero-better-bibtex)
 
 This extension aims to make Zotero effective for us LaTeX holdouts. It adds the following features:
 
@@ -20,8 +20,8 @@ The Better BibTeX [[configuration pane|Customized Exports]] can be found under t
 # Installation (one-time)
 
 After installation, the plugin will auto-update to newer releases. Install by downloading the [latest
-version](https://raw.github.com/ReichenHack/zotero-better-bibtex/master/zotero-better-bibtex-0.5.20.xpi) (**0.5.20**,
-released on 2014-05-21 18:32). If you are not prompted with a Firefox installation dialog then double-click the
+version](https://raw.github.com/AllThatIsTheCase/zotero-better-bibtex/master/zotero-better-bibtex-0.5.23.xpi) (**0.5.23**,
+released on 2014-05-28 16:40). If you are not prompted with a Firefox installation dialog then double-click the
 downloaded xpi; Firefox ought to start and present you with the installation dialog.
 
 For standalone Zotero, do the following:

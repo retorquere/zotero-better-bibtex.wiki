@@ -16,11 +16,11 @@ or there are problems preventing me from implementing a fix. Either way, submitt
 # Submitting an issue - please read carefully
 
 My time is extremely limited for a number of very great reasons (you shall have to trust me on this). Because of this, I
-cannot accept bug reports or support requests on anything but the latest version, currently at **0.5.20**.
+cannot accept bug reports or support requests on anything but the latest version, currently at **0.5.23**.
 
 If you submit an issue report,
 
-* Please make *sure* you are on the latest version, currently **0.5.20**. Auto-update will usually take care of it.
+* Please make *sure* you are on the latest version, currently **0.5.23**. Auto-update will usually take care of it.
 * Please include *specifics* of what doesn't work. I use this plugin every day myself, so "it doesn't work" is trivially
   false. Please tell me what you expected and what you see happening, and the relevant difference between them.
 * One problem/feature request, one issue.
