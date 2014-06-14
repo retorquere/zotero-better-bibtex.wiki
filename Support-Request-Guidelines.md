@@ -28,11 +28,11 @@ guidelines are very detailed, perhaps to the point of being off-putting, but ple
 simply express my ideal bug submission. I of course prefer very clearly documented issue reports over fuzzy ones, but I
 
 My time is extremely limited for a number of very great reasons (you shall have to trust me on this). Because of this, I
-cannot accept bug reports or support requests on anything but the latest version, currently at **0.5.34**.
+cannot accept bug reports or support requests on anything but the latest version, currently at **0.5.36**.
 
 If you submit an issue report,
 
-* **Please make *sure* you are on the latest version**, currently **0.5.34**. Auto-update will usually take care of it.
+* **Please make *sure* you are on the latest version**, currently **0.5.36**. Auto-update will usually take care of it.
 * **Please include *specifics* of what doesn't work**. I use this plugin every day myself, so "it doesn't work" is trivially
   false. Please tell me what you expected and what you see happening, and the relevant difference between them.
 * **Please don't file a jumble of problems in one issue**. Posting a slew of separate issues is much preferred, as I can
