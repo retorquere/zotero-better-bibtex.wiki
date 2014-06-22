@@ -8,7 +8,7 @@ Through the configuration pane of BBT you can customize the BibTeX file that wil
   Note that this also sets Zotero to display collection contents recursively.
 * **Omit fields from export**: Should you so wish, you can prevent fields of your choosing from being exported. In the
   configuration screen, add a comma-separated list of BibTeX fields you do not want to see in your export. The fields
-  are case-sensitive, separated by a comma *only*, no spaces.  preferences to slim down your exports
+  are case-sensitive, separated by a comma *only*, no spaces.
 * **[[Configurable citekey generator|Citation-Keys]]**
 * **Pull export**: You can fetch your library as part of your build, using curl (for example by using the included
   zoterobib.yaml arara rule), or with a BiblaTeX remote statement like
