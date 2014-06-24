@@ -84,4 +84,8 @@ a function doesn't take precedence over direct-field access.
 In case you have ambiguous keys (both resolve to Smith2013 for example), drag and drop won't yield the same keys
 as export (which does disambiguate them). You will have to either:
 * Set an explicit cite key for at least one of them, or
-* Configure your generator to generate non-ambigous keys (see below)
+* Configure your generator to generate non-ambigous keys (see above)
+* Disable conflict resolution in the preferences. If you disable this (it's enabled by default), BBT will not add
+  postfixes to your keys on generation to disambiguate them. This makes the keys more stable, but you'll have to keep a
+  keen eye on key conflicts yourself. BibLaTeX will report them, but they're not fatal errors, and they're not always
+  easy to spot in the compilation log
