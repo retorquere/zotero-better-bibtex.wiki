@@ -71,11 +71,12 @@ BBT adds a few filter functions that JabRef (perhaps wisely) doesn't. These are:
   want the spaces in the value passed in to be replaced with those spaces in the parameter
 - **skipwords**: filters out common words like 'of', 'the', ...
 - **select**: selects words from the value passed in. The format is *select,start,number* (1-based), so *select,1,4*
-  would select the first four words
+  would select the first four words. It is important to note that `select' works only on values that have the words
+  separated by whitespace, so the caveat below applies.
 - **ascii**: removes all non-ascii characters
 - **fold**: tries to replace diacritics with ascii look-alikes.
 
-Most functions on the item already strip whitespace and thereby make these functions sort of useless; these are mostly
+Caveat: most functions on the item already strip whitespace and thereby make these functions sort of useless; these are mostly
 useful for when you use any of the options from the table above with the initial letter uppercased, which will make sure
 a function doesn't take precedence over direct-field access.
 
