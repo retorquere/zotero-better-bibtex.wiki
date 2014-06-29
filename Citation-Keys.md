@@ -28,39 +28,38 @@ follows the [JabRef key formatting syntax](http://jabref.sourceforge.net/help/La
 set multiple patterns separated by a vertical bar, of which the first will be applied that yields a non-empty string. If
 all return a empty string, a random key will be generated. Note that in addition to the 'special' fields listed JabRef
 also allows all 'native' fields as key values; the plugin does the same but allows for *Zotero* native fields (case
-sensitive! but the first letter may be capitalized to disambiguate a field from a pattern function), not Bib(La)TeX
-native fields. The possible fields are:
+sensitive!) not Bib(La)TeX native fields. The possible fields are:
 
 |                      |                      |                      |                      |
 | -------------------- | -------------------- | -------------------- | -------------------- |
-| abstractNote         | accessDate           | applicationNumber    | archive              |
-| archiveLocation      | artworkMedium        | artworkSize          | assignee             |
-| attachments          | audioFileType        | audioRecordingFormat | billNumber           |
-| blogTitle            | bookTitle            | callNumber           | caseName             |
-| code                 | codeNumber           | codePages            | codeVolume           |
-| committee            | company              | conferenceName       | country              |
-| court                | date                 | dateAdded            | dateDecided          |
-| dateEnacted          | dateModified         | dictionaryTitle      | distributor          |
-| docketNumber         | documentNumber       | DOI                  | edition              |
-| encyclopediaTitle    | episodeNumber        | extra                | filingDate           |
-| firstPage            | forumTitle           | genre                | history              |
-| institution          | interviewMedium      | ISBN                 | ISSN                 |
-| issue                | issueDate            | issuingAuthority     | itemType             |
-| journalAbbreviation  | label                | language             | legalStatus          |
-| legislativeBody      | letterType           | libraryCatalog       | manuscriptType       |
-| mapType              | medium               | meetingName          | month                |
-| nameOfAct            | network              | notes                | number               |
-| numberOfVolumes      | numPages             | pages                | patentNumber         |
-| place                | postType             | presentationType     | priorityNumbers      |
-| proceedingsTitle     | programmingLanguage  | programTitle         | publicationTitle     |
-| publicLawNumber      | publisher            | references           | related              |
-| reporter             | reporterVolume       | reportNumber         | reportType           |
-| rights               | runningTime          | scale                | section              |
-| series               | seriesNumber         | seriesTeXt           | seriesTitle          |
-| session              | shortTitle           | source               | studio               |
-| subject              | system               | tags                 | thesisType           |
-| title                | university           | url                  | version              |
-| videoRecordingFormat | volume               | websiteTitle         | websiteType          |
+| AbstractNote         | AccessDate           | ApplicationNumber    | Archive              |
+| ArchiveLocation      | ArtworkMedium        | ArtworkSize          | Assignee             |
+| Attachments          | AudioFileType        | AudioRecordingFormat | BillNumber           |
+| BlogTitle            | BookTitle            | CallNumber           | CaseName             |
+| Code                 | CodeNumber           | CodePages            | CodeVolume           |
+| Committee            | Company              | ConferenceName       | Country              |
+| Court                | Date                 | DateAdded            | DateDecided          |
+| DateEnacted          | DateModified         | DictionaryTitle      | Distributor          |
+| DocketNumber         | DocumentNumber       | DOI                  | Edition              |
+| EncyclopediaTitle    | EpisodeNumber        | Extra                | FilingDate           |
+| FirstPage            | ForumTitle           | Genre                | History              |
+| Institution          | InterviewMedium      | ISBN                 | ISSN                 |
+| Issue                | IssueDate            | IssuingAuthority     | ItemType             |
+| JournalAbbreviation  | Label                | Language             | LegalStatus          |
+| LegislativeBody      | LetterType           | LibraryCatalog       | ManuscriptType       |
+| MapType              | Medium               | MeetingName          | Month                |
+| NameOfAct            | Network              | Notes                | Number               |
+| NumberOfVolumes      | NumPages             | Pages                | PatentNumber         |
+| Place                | PostType             | PresentationType     | PriorityNumbers      |
+| ProceedingsTitle     | ProgrammingLanguage  | ProgramTitle         | PublicationTitle     |
+| PublicLawNumber      | Publisher            | References           | Related              |
+| Reporter             | ReporterVolume       | ReportNumber         | ReportType           |
+| Rights               | RunningTime          | Scale                | Section              |
+| Series               | SeriesNumber         | SeriesTeXt           | SeriesTitle          |
+| Session              | ShortTitle           | Source               | Studio               |
+| Subject              | System               | Tags                 | ThesisType           |
+| Title                | University           | Url                  | Version              |
+| VideoRecordingFormat | Volume               | WebsiteTitle         | WebsiteType          |
 
 ## Advanced usage
 
@@ -76,9 +75,28 @@ BBT adds a few filter functions that JabRef (perhaps wisely) doesn't. These are:
 - **ascii**: removes all non-ascii characters
 - **fold**: tries to replace diacritics with ascii look-alikes.
 
-Caveat: most functions on the item already strip whitespace and thereby make these functions sort of useless; these are mostly
-useful for when you use any of the options from the table above with the initial letter uppercased, which will make sure
-a function doesn't take precedence over direct-field access.
+Caveat: the JabRef functions strip whitespace and thereby make these filter functions sort of useless; these are mostly
+useful for when you use any of the options from the table above.
+
+*Usage note*: the functions *skipwords* and *select* rely on whitespaces for word handling. The JabRef functions strip
+whitespace and thereby make these filter functions sort of useless. You will in general want to use the fields from the
+table above, which give you the values from Zotero without any changes.
+
+Example: mimicking zotero's original key generation, but replacing underscores with points (e.g. because LaTeX may choke
+on underscores):
+
+Given authors and titles
+
+- Mercier (2013) The function of reasoning [...]
+- de Groot & van Hell (2005) Handbook of Bilingualism [...]
+
+"\[author\].\[year\].\[Title:skipwords:select,1,1\]" results in
+
+- "Mercier.2013.function" and
+- "deGroot.2005.Handbook"
+
+Note that when the word from the `Title' field that ends up at the beginning after the *skipwords* treatment is a
+lowercase word, it remains just that. You can change that with the `capitalize' function if so desired.
 
 # Duplicate keys
 
