@@ -74,11 +74,9 @@ BBT adds a few filter functions that JabRef (perhaps wisely) doesn't. These are:
   separated by whitespace, so the caveat below applies.
 - **ascii**: removes all non-ascii characters
 - **fold**: tries to replace diacritics with ascii look-alikes.
+- **capitalize**: uppercases the first letter of each word
 
-Caveat: the JabRef functions strip whitespace and thereby make these filter functions sort of useless; these are mostly
-useful for when you use any of the options from the table above.
-
-*Usage note*: the functions *skipwords* and *select* rely on whitespaces for word handling. The JabRef functions strip
+*Usage note*: the functions *skipwords*, *capitalize* and *select* rely on whitespaces for word handling. The JabRef functions strip
 whitespace and thereby make these filter functions sort of useless. You will in general want to use the fields from the
 table above, which give you the values from Zotero without any changes.
 
