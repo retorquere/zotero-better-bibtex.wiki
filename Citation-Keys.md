@@ -106,3 +106,18 @@ as export (which does disambiguate them). You will have to either:
   postfixes to your keys on generation to disambiguate them. This makes the keys more stable, but you'll have to keep a
   keen eye on key conflicts yourself. BibLaTeX will report them, but they're not fatal errors, and they're not always
   easy to spot in the compilation log
+
+## <a name="stable-keys"></a>Generation of stable keys and syncing
+
+**None of this applied to you unless you sync with the Zotero servers**
+
+Better BibTeX versions after 0.5.46 generate stable citation keys across your entire library. Quite a bit of trickery
+is involved in doing this, and some of this trickery could cause an undue burden on the Zotero sync infrastructure.
+Because of this, you will be required to sync your library every 1000 or so item changes -- and a citekey generation
+*counts as an item change*. You could be confronted with an error message during export using Better Bib(La)TeX (only!
+other translators are not affected!) saying you need to sync (in fact you most likely ended up here because of that
+message). At this point you will not be able to export using Better BibTeX until you have synced or have disabled sync.
+I am terribly sorry having to do this, but not doing this would risk sync being permanently impossible, as the Zotero
+server will kick you out if a sync takes too long. I realize this hack is incredibly inconvenient, but it's for your own
+safety. If you have auto-sync enabled (which the Zotero team highly recommends) you will likely never trigger this
+failsafe.
