@@ -107,7 +107,7 @@ Given authors and titles
 - "Mercier.2013.function" and
 - "deGroot.2005.Handbook"
 
-Note that when the word from the `Title' field that ends up at the beginning after the *skipwords* treatment is a
+Note that when the word from the `Title` field that ends up at the beginning after the *skipwords* treatment is a
 lowercase word, it remains just that. You can change that with the `capitalize' function if so desired.
 
 # Duplicate keys
