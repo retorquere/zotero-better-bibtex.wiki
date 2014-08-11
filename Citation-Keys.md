@@ -102,7 +102,7 @@ Given authors and titles
 - Mercier (2013) The function of reasoning [...]
 - de Groot & van Hell (2005) Handbook of Bilingualism [...]
 
-"\[author\].\[year\].\[Title:skipwords:select,1,1\]" results in
+`\[author\].\[year\].\[Title:skipwords:select,1,1\]` results in
 
 - "Mercier.2013.function" and
 - "deGroot.2005.Handbook"
