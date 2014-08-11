@@ -67,30 +67,30 @@ BBT adds a few fields, flags and filter functions that JabRef (perhaps wisely) d
 
 ### Functions
 
-- **journal**: returns the journal *abbreviation* (I know, counterintuitive, but best mimics JabRef). If you want the
-  full journal title, use **PublicationTitle**. **journal** returns the same as **JournalAbbreviation**, if set; if not
+- `journal`: returns the journal *abbreviation* (I know, counterintuitive, but best mimics JabRef). If you want the
+  full journal title, use `PublicationTitle`. `journal` returns the same as `JournalAbbreviation`, if set; if not
   set, and 'automatic journal abbreviation' is enabled in the BBT settings, will use the same abbreviation filter Zotero
-  uses in the wordprocessor integration. You might want to use the *nopunct* filter (see below) on this.
+  uses in the wordprocessor integration. You might want to use the `nopunct` filter (see below) on this.
 
 ### Flags
 
-- **+initials** adds initials to any author name function. Specify using e.g. [auth+initials]
+- `+initials` adds initials to any author name function. Specify using e.g. [auth+initials]
 
 ### Filters
 
-- **nopunct**: removes punctuation
-- **condense**: this replaces spaces in the value passed in. You can specify what to replace it with by adding it as a
-  parameter, e.g *condense,_* will replace spaces with underscores. **Parameters should not contain spaces** unless you
+- `nopunct`: removes punctuation
+- `condense`: this replaces spaces in the value passed in. You can specify what to replace it with by adding it as a
+  parameter, e.g `condense,_` will replace spaces with underscores. **Parameters should not contain spaces** unless you
   want the spaces in the value passed in to be replaced with those spaces in the parameter
-- **skipwords**: filters out common words like 'of', 'the', ...
-- **select**: selects words from the value passed in. The format is *select,start,number* (1-based), so *select,1,4*
+- `skipwords`: filters out common words like 'of', 'the', ...
+- `select`: selects words from the value passed in. The format is `select,start,number` (1-based), so `select,1,4`
   would select the first four words. It is important to note that `select' works only on values that have the words
   separated by whitespace, so the caveat below applies.
-- **ascii**: removes all non-ascii characters
-- **fold**: tries to replace diacritics with ascii look-alikes.
-- **capitalize**: uppercases the first letter of each word
+- `ascii`: removes all non-ascii characters
+- `fold`: tries to replace diacritics with ascii look-alikes.
+- `capitalize`: uppercases the first letter of each word
 
-*Usage note*: the functions *skipwords*, *capitalize* and *select* rely on whitespaces for word handling. The JabRef functions strip
+*Usage note*: the functions `skipwords`, `capitalize` and `select` rely on whitespaces for word handling. The JabRef functions strip
 whitespace and thereby make these filter functions sort of useless. You will in general want to use the fields from the
 table above, which give you the values from Zotero without any changes.
 
@@ -107,7 +107,7 @@ Given authors and titles
 - "Mercier.2013.function" and
 - "deGroot.2005.Handbook"
 
-Note that when the word from the `Title` field that ends up at the beginning after the *skipwords* treatment is a
+Note that when the word from the `Title` field that ends up at the beginning after the `skipwords` treatment is a
 lowercase word, it remains just that. You can change that with the `capitalize' function if so desired.
 
 # Duplicate keys
