@@ -63,7 +63,7 @@ sensitive!) not Bib(La)TeX native fields. The possible fields are:
 
 ## Advanced usage
 
-BBT adds a few fields and filter functions that JabRef (perhaps wisely) doesn't. These are:
+BBT adds a few fields, flags and filter functions that JabRef (perhaps wisely) doesn't. These are:
 
 ### Functions
 
@@ -71,6 +71,10 @@ BBT adds a few fields and filter functions that JabRef (perhaps wisely) doesn't.
   full journal title, use **PublicationTitle**. **journal** returns the same as **JournalAbbreviation**, if set; if not
   set, and 'automatic journal abbreviation' is enabled in the BBT settings, will use the same abbreviation filter Zotero
   uses in the wordprocessor integration. You might want to use the *nopunct* filter (see below) on this.
+
+### Flags
+
+- **+initials** adds initials to any author name function. Specify using e.g. [auth+initials]
 
 ### Filters
 
