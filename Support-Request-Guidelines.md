@@ -37,7 +37,7 @@ If you submit an issue report,
   otherwise, open a new issue. I rather have duplicate issues than issues I cannot close because they are in fact two or
   more issues.
 * **If your problem pertains to *importing BibTeX files*,** you ***must*** put up a sample for me to reproduce the issue with.
-  *Do not* paste the sample in the issue, as the issue tracker will format it into oblivioin. Instead, choose one of
+  *Do not* paste the sample in the issue, as the issue tracker will format it into oblivion. Instead, choose one of
   these two options:
   * Post an URL in the issue where I can download your sample, or
   * Put the sample in a [gist](https://gist.github.com/) and post the URL of the gist into the issue, or 
