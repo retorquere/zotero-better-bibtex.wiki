@@ -110,22 +110,9 @@ Given authors and titles
 Note that when the word from the `Title` field that ends up at the beginning after the `skipwords` treatment is a
 lowercase word, it remains just that. You can change that with the `capitalize` function if so desired.
 
-# Duplicate keys
+# Generation of stable keys and syncing
 
-In case you have ambiguous keys (both resolve to Smith2013 for example), drag and drop won't yield the same keys
-as export (which does disambiguate them). You will have to either:
-* Set an explicit cite key for at least one of them, or
-* Configure your generator to generate non-ambigous keys (see above)
-* Disable conflict resolution in the preferences. If you disable this (it's enabled by default), BBT will not add
-  postfixes to your keys on generation to disambiguate them. This makes the keys more stable, but you'll have to keep a
-  keen eye on key conflicts yourself. BibLaTeX will report them, but they're not fatal errors, and they're not always
-  easy to spot in the compilation log
-
-## <a name="stable-keys"></a>Generation of stable keys and syncing
-
-**None of this applied to you unless you sync with the Zotero servers**
-
-Better BibTeX versions after 0.5.46 generate stable citation keys across your entire library. Quite a bit of trickery
+Better BibTeX versions after 0.6.46 generate stable citation keys across your entire library. Quite a bit of trickery
 is involved in doing this, and some of this trickery could cause an undue burden on the Zotero sync infrastructure.
 Because of this, you will be required to sync your library every 1000 or so item changes -- and a citekey generation
 *counts as an item change*. You could be confronted with an error message during export using Better Bib(La)TeX (only!
