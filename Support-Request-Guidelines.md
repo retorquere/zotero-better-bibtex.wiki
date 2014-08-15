@@ -38,7 +38,7 @@ If you submit an issue report,
   more issues.
 * **If your problem pertains to *importing BibTeX files*,** you ***must*** put up a sample for me to reproduce the issue with.
   *Do not* paste the sample in the issue, as the issue tracker will format it into oblivion. Instead, choose one of
-  these two options:
+  these options:
   * Post an URL in the issue where I can download your sample, or
   * Put the sample in a [gist](https://gist.github.com/) and post the URL of the gist into the issue, or 
   * upload your files to [dbinbox](http://dbinbox.com/allthatisthecase) -- please use descriptive file names (at least
