@@ -44,7 +44,7 @@ If you submit an issue report,
   * upload your files to [dbinbox](http://dbinbox.com/allthatisthecase) -- please use descriptive file names (at least
     the issue number), as I can't see who uploaded what.
 * **If your problem pertains to *exporting BibTeX files*,** you ***must*** put up a sample for me to reproduce the issue
-* with, exported in `Zotero TestCase` format. For making the sample available to me: see 'import issues' in the
+  with, exported in `Zotero TestCase` format. For making the sample available to me: see 'import issues' in the
   point directly above.
 * **If your problem pertains to BBT interfering with other plugins** (which wouldn't be the first time), and this interference
   has something to do with importing, you ***must*** include a sample file that triggers the issue. I know it may seem
