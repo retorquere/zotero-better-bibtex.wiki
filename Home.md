@@ -51,4 +51,4 @@ prefer fuzzy ones over missed ones.
 # Plans
 
 * add "citekey" columns to reference list view
-* Submission to Mozilla Extension registry
+* Submission to Mozilla Extension registry is off the table -- MER moves *much* to slow for my sometimes daily releases.
