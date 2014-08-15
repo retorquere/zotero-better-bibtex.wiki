@@ -51,4 +51,6 @@ prefer fuzzy ones over missed ones.
 # Plans
 
 * add "citekey" columns to reference list view
+* add "citeley" field to reference editor
+* sync citekey cleanly without abusing the "extra" field
 * Submission to Mozilla Extension registry is off the table -- MER moves *much* to slow for my sometimes daily releases.

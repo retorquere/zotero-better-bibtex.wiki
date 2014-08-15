@@ -110,15 +110,34 @@ Given authors and titles
 Note that when the word from the `Title` field that ends up at the beginning after the `skipwords` treatment is a
 lowercase word, it remains just that. You can change that with the `capitalize` function if so desired.
 
-# Generation of stable keys and syncing
+# Generation of stable keys, and syncing
 
-Better BibTeX versions after 0.6.46 generate stable citation keys across your entire library. Quite a bit of trickery
-is involved in doing this, and some of this trickery could cause an undue burden on the Zotero sync infrastructure.
-Because of this, you will be required to sync your library every 1000 or so item changes -- and a citekey generation
-*counts as an item change*. You could be confronted with an error message during export using Better Bib(La)TeX (only!
-other translators are not affected!) saying you need to sync (in fact you most likely ended up here because of that
-message). At this point you will not be able to export using Better BibTeX until you have synced or have disabled sync.
+Better BibTeX versions after 0.6.8 generate stable citation keys across your entire library. These stable keys come in
+two flavors:
+
+1. 'soft' keys, which auto-update whenever the relevant data from the reference does, and
+2. 'pinned' or 'fixed' keys, which don't.
+
+The pinned keys show up in the 'extra' field of your references, and sync across libraries. You cannot see the soft keys
+(yet; being worked on), and the soft keys **do not sync** (yet; being worked on), but they're present in a separate
+database so partial exports will know to generate keys not already in use (even if that is a 'soft' use), and so these
+soft keys will reliably survive restarts of Zotero.
+
+Quite a bit of trickery is involved in generating these stable keys, and some of this trickery could cause an undue burden
+on the Zotero sync infrastructure. To prevent such strain on the Zotero sync servers, the following restrictions are in
+place:
+
+* By default, BBT only generates soft keys. You can generate a pinned key by right-clicking the reference and choosing
+  'Generate BibTeX key'. You can clear this key either by editing the extra field, or right-clicking the reference and
+  selecting 'clear BibTeX key'.
+* If you want to make sure all your exported BibTeX files have pinned keys (very useful if you have a shared library, or
+  you work from multiple workstations), go into the BBT preferences and select 'on export'. This option will be greyed out
+  unless you have Zotero sync off, or, if enabled, have set it to auto-sync. Each pinned key change (or clearing of a
+  pinned key) means a change to the reference, and that means the item will be synced if you have that set up. Massive
+  amounts of key changes (which can easily happen if you have on-export and you export your full library) could
+  overwhelm the Zotero sync service if presented in sudden bulk; automatic syncing ameliorates that problem. I'm working
+  on a change so you can make this a per-library setting, and a change that syncs citekeys outside the Zotero servers.
+* If you always want pinned keys, go into the BBT preferences and select 'on change'.
+
 I am terribly sorry having to do this, but not doing this would risk sync being permanently impossible, as the Zotero
-server will kick you out if a sync takes too long. I realize this hack is incredibly inconvenient, but it's for your own
-safety. If you have auto-sync enabled (which the Zotero team highly recommends) you will likely never trigger this
-failsafe.
+server will kick you out if a sync takes too long.
