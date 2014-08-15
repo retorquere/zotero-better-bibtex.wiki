@@ -27,8 +27,8 @@ The Better BibTeX [[configuration pane|Customized Exports]] can be found under t
 
 # Installation (one-time)
 
-After installation, the plugin will auto-update to newer releases. Install by downloading the [latest version](https://github.com/ZotPlus/zotero-better-bibtex/raw/master/zotero-better-bibtex-0.6.3.xpi) (**0.6.3**,
-released on 2014-08-11 13:49). If you are not prompted with a Firefox installation dialog then double-click the
+After installation, the plugin will auto-update to newer releases. Install by downloading the [latest version](https://github.com/ZotPlus/zotero-better-bibtex/raw/master/zotero-better-bibtex-0.6.7.xpi) (**0.6.7**,
+released on 2014-08-15 16:08). If you are not prompted with a Firefox installation dialog then double-click the
 downloaded xpi; Firefox ought to start and present you with the installation dialog.
 
 For standalone Zotero, do the following:
@@ -36,7 +36,7 @@ For standalone Zotero, do the following:
 1. In the main menu go to Tools > Add-ons
 2. Select 'Extensions'
 3. Click on the gear in the top-right corner and choose 'Install Add-on From File...'
-4. Choose .xpi that you’ve just downloaded, click 'Install'
+4. Choose .xpi that you've just downloaded, click 'Install'
 5. Restart Zotero
 
 # Got problems? We got fixes!
