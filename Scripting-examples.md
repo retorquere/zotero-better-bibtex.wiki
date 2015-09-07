@@ -1,4 +1,4 @@
-Please have a look at the [documentation](https://zotplus.github.io/better-bibtex/export.html).
+Please have a look at the [documentation](https://zotplus.github.io/better-bibtex/scripting.html).
 
 For BibTeX only, on `webpage` entries, add a note for the last accessed date, and a `\url` tag within the `howpublished` field:
 ```js
@@ -11,7 +11,7 @@ if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
     }
   }
 ```
-Note: using `bibtex:`, `this.has.url.value` does not take into account the `fancyURLs` setting.
+Note: encoding `this.has.url.value` this way does not take into account the `Translator.fancyURLs` setting.
 
 The following script does:
 ```js
