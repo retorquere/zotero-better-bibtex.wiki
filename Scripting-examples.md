@@ -28,7 +28,7 @@ if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
 If you want to retain commas in your keywords (e.g. for chemical elements) and separate with a comma-space, you could do:
 
 ```js
-this.add({ name: 'keywords', replace: true, value: item.tags, sep: ', ' });
+this.add({ name: 'keywords', replace: true, value: this.item.tags, sep: ', ' });
 ```
 
 as the default encoder knows what to do with arrays, if you give it a separator.
