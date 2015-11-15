@@ -1,4 +1,4 @@
-Please have a look at the [documentation](https://zotplus.github.io/better-bibtex/scripting.html).
+Please have a look at the [[Scripting]] documentation for the API(ish).
 
 For BibTeX only, on `webpage` entries, add a note for the last accessed date, and a `\url` tag within the `howpublished` field:
 ```js
