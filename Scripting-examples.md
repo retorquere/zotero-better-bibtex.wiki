@@ -19,19 +19,6 @@ if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
     }
   }
 ```
-Note: encoding `this.has.url.value` this way does not take into account the `Translator.fancyURLs` setting.
-
-The following script does:
-```js
-if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
-    if (this.has.urldate) {
-      this.add({ name: 'note', value: "(accessed " + this.has.urldate.value + ")" });
-    }
-    if (this.has.url) {
-      this.add({name: 'howpublished', value: this.has.url.value, enc: 'url'});
-    }
-  }
-```
 
 If you want to retain commas in your keywords (e.g. for chemical elements) and separate with a comma-space, you could do:
 
