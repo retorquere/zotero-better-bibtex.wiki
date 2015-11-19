@@ -11,11 +11,11 @@ and cached. Please have a look at the [[Scripting]] documentation for the API(is
 For BibTeX only, on `webpage` entries, add a note for the last accessed date, and a `\url` tag within the `howpublished` field:
 ```js
 if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
-    if (this.has.urldate) {
-      this.add({ name: 'note', value: "(accessed " + this.has.urldate.value + ")" });
+    if (this.item.accessDate) {
+      this.add({ name: 'note', value: "(accessed " + this.item.accessDate + ")" });
     }
-    if (this.has.url) {
-      this.add({ name: 'howpublished', bibtex: "{\\url{" + this.enc_verbatim({value: this.has.url.value}) + "}}" });
+    if (this.item.url) {
+      this.add({ name: 'howpublished', bibtex: "{\\url{" + this.enc_verbatim({value: this.item.url}) + "}}" });
     }
   }
 ```
