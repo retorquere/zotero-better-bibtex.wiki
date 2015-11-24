@@ -8,7 +8,10 @@ is empty by default. In this, preference, you can paste a javascript string whic
 generated in the Bib(La)TeX exporter. In this code, you have access to the reference just before it will be written out
 and cached. Please have a look at the [[Scripting]] documentation for the API(ish).
 
-For BibTeX only, on `webpage` entries, add a note for the last accessed date, and a `\url` tag within the `howpublished` field:
+## Add accessdate, url for BibTeX
+
+Since BibTeX doesn't really have well-defined behavior across styles the way BibLaTeX does, BBT can't generate URL data which is compatible with all BibTeX styles. If you know the style you use yourself, you can add the data in the format you want using a postscript. The script below will add a note for the last accessed date, and a `\url` tag within the `howpublished` field, but only for BibTeX, not for BibLaTeX, and only for `webpage` entries:
+
 ```js
 if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
     if (this.item.accessDate) {
@@ -19,6 +22,8 @@ if (this.item.itemType === 'webpage' && Translator.BetterBibTeX) {
     }
   }
 ```
+
+## Comma's in keywords
 
 If you want to retain commas in your keywords (e.g. for chemical elements) and separate with a comma-space, you could do:
 
