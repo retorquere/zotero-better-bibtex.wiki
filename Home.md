@@ -13,7 +13,7 @@ Zotero:
   of LaTeX constructs, so stuff like \"{o} or \"o will be converted to their unicode equivalents on import. If you need
   literal LaTeX in your export: surround it with &lt;pre&gt;....&lt;/pre&gt; tags.
 * Integration with **[[Report Customizer|Citation Keys]]**
-* Set your own, fixed **[[Citation Keys]]**, generate citation keys from JabRef patterns, drag and drop LaTeX citations, add other custom BibLaTeX fields
+* Set your own, fixed **[[Citation Keys]]**, generate citation keys from [JabRef patterns](http://jabref.sourceforge.net/help/LabelPatterns.php), drag and drop LaTeX citations, add other custom BibLaTeX fields
 * **[[Customized Exports]]**
 * **Jabref groups import/export**: During import, if JabRef explicit (not dynamic) groups are present, collections will
   be created to mirror these. During export, collections will be added to the export as explicit jabref groups.
