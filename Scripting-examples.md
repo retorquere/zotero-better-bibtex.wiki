@@ -32,3 +32,13 @@ this.add({ name: 'keywords', replace: true, value: this.item.tags, sep: ', ' });
 ```
 
 as the default encoder knows what to do with arrays, if you give it a separator.
+
+## Add DOI in note field
+
+```js
+if (this.item.DOI) {
+  var doi = this.item.DOI;
+  if (doi.indexOf('doi:') != 0) { doi = 'doi:' + doi; }
+  this.add({ name: 'note', duplicate: true, value: '[' + doi + ']' });
+}
+```
