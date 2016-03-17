@@ -42,3 +42,16 @@ if (this.item.DOI) {
   this.add({ name: 'note', duplicate: true, value: '[' + doi + ']' });
 }
 ```
+
+## Add arXiv data
+
+arXiv is a bit of an odd duck. It really isn't a journal, so it shouldn't be the journal title, and their own recommendations on how to include arXiv IDs is a little lacking: [this](https://arxiv.org/help/faq/references) doesn't say where to include the `arXiv:...` identfier, and [this](http://arxiv.org/hypertex/bibstyles/) says *not* to include it. Nor does it give any recommendations on how to achieve the [desired output](https://arxiv.org/help/faq/references).
+
+But for arguments' sake, let's say you get the desired output by including an empty `journaltitle` field (ugh) and stuff the `arXiv:...` ID in the `pages` field (*ugh*). You could do that with the following postscript:
+
+```
+if (this.item.arXiv) {
+  this.add({ name: 'journaltitle', bibtex: '{}' });
+  this.add({ name: 'pages', value: this.item.arXiv });
+}
+```
