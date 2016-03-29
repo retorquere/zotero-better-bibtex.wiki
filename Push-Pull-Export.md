@@ -1,7 +1,3 @@
----
-title: Push/Pull Export
----
-
 # Push Export
 
 When exporting using Better Bib(La)Tex you will be offered a new export option: Keep Updated. Checking this option
