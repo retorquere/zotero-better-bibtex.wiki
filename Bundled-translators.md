@@ -1,7 +1,3 @@
----
-title: Bundled translators
----
-
 Better BibTeX bundles 8 translators:
 
 | Translator | Auto-Export? |   |
