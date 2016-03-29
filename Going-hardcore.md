@@ -1,8 +1,3 @@
----
-title: "Going hardcore; Zotero as a BibTeX manager"
-nav: Going hardcore
----
-
 If you'd really just rather hand-code your LaTeX constructs, BBT makes that possible:
 
 * You can add literal LaTeX anywhere in your reference by surrounding it with &lt;pre&gt;....&lt;/pre&gt; tags. BBT will
