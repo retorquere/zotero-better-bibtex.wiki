@@ -1,0 +1,1 @@
+Better BibTeX includes an exporter called "Collected notes". This exporter will export just notes -- standalone notes and notes attached to references -- to HTML. This way, Zotero can serve as a (very) simple research notebook.
