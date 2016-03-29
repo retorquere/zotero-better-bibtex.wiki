@@ -1,7 +1,3 @@
----
-title: Configuration
----
-
 The configuration of Better BibTeX is a little baroque compared to the standard Zotero Bib(La)TeX exporters (which only
 have hidden preferences). The defaults should just work, but here's an attempt to describe what they do.
 
