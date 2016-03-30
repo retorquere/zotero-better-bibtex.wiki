@@ -23,12 +23,11 @@ Zotero:
 
 ## Configuration
 
-The Better BibTeX [[configuration pane|Customized Exports]] can be found under the regular Zotero preferences pane, tab 'Better Bib(La)TeX'.
+The Better BibTeX [[Configuration]] can be found under the regular Zotero preferences pane, tab 'Better Bib(La)TeX'.
 
 # Installation (one-time)
 
-After installation, the plugin will auto-update to newer releases. Install by downloading the [latest version](https://github.com/ZotPlus/zotero-better-bibtex/raw/master/zotero-better-bibtex-0.6.10.xpi) (**0.6.10**,
-released on 2014-08-15 23:48). If you are not prompted with a Firefox installation dialog then double-click the
+After installation, the plugin will auto-update to newer releases. Install by downloading the [latest version](https://github.com/retorquere/zotero-better-bibtex/releases/latest). If you are not prompted with a Firefox installation dialog then double-click the
 downloaded xpi; Firefox ought to start and present you with the installation dialog.
 
 For standalone Zotero, do the following:
@@ -41,8 +40,8 @@ For standalone Zotero, do the following:
 
 # Got problems? We got fixes!
 
-If you have any questions on the use of the plugin, please do not hesitate to file a GitHub issue to ask for help. If
-you're reporting a bug in the plugin, please take a moment to glance through the [[Support Request Guidelines]]; it will
+If you have any questions on the use of the plugin, please do not hesitate to [[file a GitHub issue|https://github.com/retorquere/zotero-better-bibtex/issues/new]] to ask for help. If
+you're reporting a bug in the plugin, please take a moment to glance through the [[Support Request Guidelines|https://github.com/retorquere/zotero-better-bibtex/blob/master/CONTRIBUTING.md]]; it will
 make sure I get your problem fixed as quick as possible. Clear bug reports commonly have time-to-fix of 10 minutes. The
 guidelines are very detailed, perhaps to the point of being off-putting, but please do not fret; these guidelines
 simply express my ideal bug submission. I of course prefer very clearly documented issue reports over fuzzy ones, but I
