@@ -21,23 +21,6 @@ Zotero:
 * **[[Pull Export|Push and Pull Export]]** from the embedded webserver
 * Automatic **[[journal abbreviation|Citation Keys]]**
 
-## Configuration
-
-The Better BibTeX [[Configuration]] can be found under the regular Zotero preferences pane, tab 'Better Bib(La)TeX'.
-
-# Installation (one-time)
-
-After installation, the plugin will auto-update to newer releases. Install by downloading the [latest version](https://github.com/retorquere/zotero-better-bibtex/releases/latest). If you are not prompted with a Firefox installation dialog then double-click the
-downloaded xpi; Firefox ought to start and present you with the installation dialog.
-
-For standalone Zotero, do the following:
-
-1. In the main menu go to Tools > Add-ons
-2. Select 'Extensions'
-3. Click on the gear in the top-right corner and choose 'Install Add-on From File...'
-4. Choose .xpi that you've just downloaded, click 'Install'
-5. Restart Zotero
-
 # Got problems? We got fixes!
 
 If you have any questions on the use of the plugin, please do not hesitate to [[file a GitHub issue|https://github.com/retorquere/zotero-better-bibtex/issues/new]] to ask for help. If
@@ -46,11 +29,3 @@ make sure I get your problem fixed as quick as possible. Clear bug reports commo
 guidelines are very detailed, perhaps to the point of being off-putting, but please do not fret; these guidelines
 simply express my ideal bug submission. I of course prefer very clearly documented issue reports over fuzzy ones, but I
 prefer fuzzy ones over missed ones.
-
-# Plans
-
-* add "citekey" columns to reference list view
-* add "citeley" field to reference editor
-* sync citekey cleanly without abusing the "extra" field
-* faster journal abbreviator using the [LTWA](http://www.issn.org/services/online-services/access-to-the-ltwa/)
-* Submission to Mozilla Extension registry is off the table -- MER moves *much* to slow for my sometimes daily releases.
