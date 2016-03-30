@@ -18,7 +18,7 @@ Zotero:
 * **Jabref groups import/export**: During import, if JabRef explicit (not dynamic) groups are present, collections will
   be created to mirror these. During export, collections will be added to the export as explicit jabref groups.
 * **Fixes date field exports**: export dates like 'forthcoming' as 'forthcoming' instead of empty.
-* **[[Pull Export]]** from the embedded webserver
+* **[[Pull Export|Push and Pull Export]]** from the embedded webserver
 * Automatic **[[journal abbreviation|Citation Keys]]**
 
 ## Configuration
