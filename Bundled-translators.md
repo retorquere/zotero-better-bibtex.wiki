@@ -8,7 +8,7 @@ These translators are supported by the auto-export functionality built into Bett
 * **Better BibTeX** exports and imports references in BibTeX format
 * **Pandoc JSON** exports references in pandoc-compatible CSL-JSON format, with added citation keys and parsing of metadata
 * **Pandoc YAML** exports the same as the **Pandoc JSON** exporter, but in YAML format
-* **Collected Notes** exports your standalone notes (only) in HTML. It does not export the contents of the "extra" field
+* **Collected Notes** exports just notes -- standalone notes and notes attached to references, not the extra field -- to HTML. This way, Zotero can serve as a (very) simple research notebook.
 
 ## Import
 
