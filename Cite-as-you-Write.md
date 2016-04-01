@@ -30,7 +30,7 @@ BBT now exposes (if you have HTTP export on in the preferences) an URL at http:/
 the following URL parameters:
 
 | parameter |   |
-| --------- | - |
+| --------- | --- |
 | `probe`   | If set to any non-empty value, returns `ready`. You can use this to test whether BBT CAYW picking is live; it will not pop up the picker |
 | `format`  | Set the output format. Possible values are `translate` (invoke a Zotero translator), `mmd` (MultiMarkdown), `pandoc`, `scannable-cite` (for [RTF/ODF-Scan for Zotero](http://zotero-odf-scan.github.io/zotero-odf-scan/)), and `latex`. By default `latex` will use the `cite` command; you can override this by adding a `command` parameter; alternately, you can use a format starting with `cite` for the same effect |
 | `clipboard` | Any non-empty value will copy the results to the clipboard |
