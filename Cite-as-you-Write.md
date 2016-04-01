@@ -47,6 +47,7 @@ If you picked the `translate` format, you can pass the following extra parameter
 
 The picker passes the following data along with your picked references if you filled them out:
 
+| field    |   |
 | -------- | --------- |
 | `locator` | the place within the work (e.g. page number) |
 | `prefix` | for stuff like "see ..." |
