@@ -1161,14 +1161,14 @@
 - autosave not working [\#181](https://github.com/retorquere/zotero-better-bibtex/issues/181)
 
 ## [0.9.14](https://github.com/retorquere/zotero-better-bibtex/tree/0.9.14) (2015-04-28)
-[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/test-profiles...0.9.14)
+[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/0.9.2...0.9.14)
 
 **Fixed bugs:**
 
 - Auto-export ignores ASCII-enforcement [\#179](https://github.com/retorquere/zotero-better-bibtex/issues/179)
 
-## [test-profiles](https://github.com/retorquere/zotero-better-bibtex/tree/test-profiles) (2015-04-19)
-[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/0.9.0...test-profiles)
+## [0.9.2](https://github.com/retorquere/zotero-better-bibtex/tree/0.9.2) (2015-04-19)
+[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/0.9.0...0.9.2)
 
 **Closed issues:**
 
