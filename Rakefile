@@ -68,6 +68,12 @@ class Site
         "[#{label}](#{link.gsub(' ', '-')})"
       }
 
+      md += "\n\n" + """
+        <script type = 'text/javascript'>
+          window.setTimeout(function(){ window.location.href = 'https://github.com/retorquere/zotero-better-bibtex/wiki/#{File.basename(src, File.extname(src))}'; },3000)
+        </script>
+      """.strip
+
       tgt.write(md)
     }
   end
