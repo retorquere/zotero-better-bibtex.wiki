@@ -1,0 +1,112 @@
+require 'shellwords'
+require 'yaml'
+require 'open-uri'
+require 'rake'
+
+class Site
+  include Rake::DSL
+
+  def initialize(options)
+    %w{repo clone subdir subsite branch}.each{|var|
+      self.instance_variable_set("@#{var}".to_sym, options[var.to_sym])
+    }
+
+    raise "No repo" unless @repo
+    raise "No clone" unless @clone
+
+    @branch ||= 'master'
+    @dir = @subdir ? File.join(@clone, @subdir) : @clone
+    @subsite = @subsite ? '/' + @subsite : ''
+    @redirects = File.file?('redir.yml') ? YAML::load_file('redir.yml') : {}
+  end
+
+  def remove(file, extensions)
+    extensions.collect{|ext| file + '.' + ext}.each{|tgt|
+      sh "cd #{@dir.shellescape} && git rm --ignore-unmatch -f #{tgt.shellescape}"
+      File.unlink(File.join(@dir, tgt)) if File.file?(File.join(@dir, tgt))
+    }
+  end
+
+  def cleanup_redirects
+    @redirects.each_pair{|from, to|
+      raise "Redir: #{from}.md does not exist" unless File.file?("#{from}.md")
+      to.each{|tgt|
+        remove(tgt, %w{html md})
+      }
+    }
+  end
+
+  def copy(src)
+    if src == 'Home.md'
+      target = File.join(@dir, 'index.md')
+      title = nil
+    else
+      target = File.join(@dir, src)
+      title = File.basename(src, File.extname(src)).gsub('-', ' ')
+    end
+
+    open(target, 'w'){|tgt|
+      header = {
+        'title' => title || 'Better BibTeX',
+        'redirect_from' => (@redirects[File.basename(src, File.extname(src))] || []).collect{|to| "#{@subsite}/#{to}.html"}
+      }
+      case header['redirect_from'].length
+      when 0 then header.delete('redirect_from')
+      when 1 then header['redirect_from'] = header['redirect_from'].first
+      end
+      tgt.puts(header.to_yaml + "---")
+      tgt.puts('# ' + title + "\n\n") if title
+      md = open(src).read
+      md.gsub!(/\[\[(.*?)\]\]/){|match|
+        link = $1
+        if link =~ /\|/
+          label, link = link.split('|', 2)
+        else
+          label = link
+        end
+
+        "[#{label}](#{link.gsub(' ', '-')})"
+      }
+
+      tgt.write(md)
+    }
+  end
+
+  def publish
+    sh "git clone #{@repo.shellescape} #{@clone.shellescape}" unless File.directory?(@clone)
+    sh "cd #{@clone.shellescape} && git pull"
+    sh "cd #{@clone.shellescape} && git checkout #{@branch.shellescape}"
+
+    cleanup_redirects
+    remove('index', %w{html})
+
+    Dir['*.md'].reject{|md| md =~ /^_/}.each{|src| copy(src) }
+
+    open(File.join(@dir, 'update.rdf'), 'w'){|update| update.write(open('https://github.com/retorquere/zotero-better-bibtex/releases/download/update.rdf/update.rdf').read) }
+
+    sh "cd #{@dir.shellescape} && git add *"
+    sh "cd #{@clone.shellescape} && git commit -m 'Site update' || true"
+    sh "cd #{@clone.shellescape} && git push"
+  end
+end
+
+task :publish do
+  Site.new(
+    repo: 'git@github.com:retorquere/zotero-better-bibtex.git',
+    clone: 'retorquere',
+    branch: 'gh-pages',
+    subsite: 'zotero-better-bibtex'
+  ).publish
+  Site.new(
+    repo: 'git@github.com:ZotPlus/ZotPlus.github.io.git',
+    clone: 'zotplus',
+    subdir: 'better-bibtex',
+    subsite: 'better-bibtex'
+  ).publish
+  Site.new(
+    repo: 'git@github.com:ZotPlus/ZotPlus.github.io.git',
+    clone: 'zotplus',
+    subdir: 'zotero-better-bibtex',
+    subsite: 'zotero-better-bibtex'
+  ).publish
+end

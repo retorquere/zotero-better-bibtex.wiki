@@ -1,3 +1,28 @@
 ---
 Support:
 - support
+Cite-as-you-Write:
+- cayw
+Changelog:
+- CHANGELOG
+Citation-Keys:
+- citation-keys
+Bundled-translators:
+- collected-notes
+- translators
+Configuration:
+- configuration
+Customized-Exports:
+- export
+Going-hardcore:
+- hardcore
+Niceties:
+- niceties
+Performance:
+- performance
+Push-and-Pull-Export:
+- pull-export
+Support:
+- support
+Unicode-and-Markup:
+- unicode
