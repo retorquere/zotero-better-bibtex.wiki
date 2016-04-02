@@ -8,8 +8,19 @@
 
 - Ability to handle original publication date [\#237](https://github.com/retorquere/zotero-better-bibtex/issues/237)
 
+**Fixed bugs:**
+
+- Export url field in wrong tab [\#469](https://github.com/retorquere/zotero-better-bibtex/issues/469)
+- Zotero Better Bib\(La\)Tex is not compatible with Iceweasel 38.7.1 [\#468](https://github.com/retorquere/zotero-better-bibtex/issues/468)
+
 ## [1.6.39](https://github.com/retorquere/zotero-better-bibtex/tree/1.6.39) (2016-03-29)
-[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/1.6.38...1.6.39)
+[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/1.6.40...1.6.39)
+
+## [1.6.40](https://github.com/retorquere/zotero-better-bibtex/tree/1.6.40) (2016-03-28)
+[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/1.6.41...1.6.40)
+
+## [1.6.41](https://github.com/retorquere/zotero-better-bibtex/tree/1.6.41) (2016-03-28)
+[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/1.6.38...1.6.41)
 
 **Fixed bugs:**
 
