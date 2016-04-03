@@ -116,3 +116,18 @@ task :publish do
     subsite: 'zotero-better-bibtex'
   ).publish
 end
+
+task :links do
+  Dir['*.md'].each{|md|
+    body = open(md).read
+    body.gsub(/\[\[(.*?)\]\]/){|match|
+      link = $1.split('|', 2)[-1].gsub(' ', '-').sub(/#.*/, '') + '.md'
+      puts "#{md} links to non-existent #{link}" unless link =~ /^http/ || File.file?(link)
+    }
+    body.gsub(/\[(.*?)\]\((.*?)\)/){|match|
+      link = $2
+      puts "#{md} links to non-existent #{link}" unless link =~ /^http/ || File.file?(link)
+      puts "#{md} has absolute link to #{link}" if link.start_with?('https://github.com/retorquere/zotero-better-bibtex/wiki')
+    }
+  }
+end
