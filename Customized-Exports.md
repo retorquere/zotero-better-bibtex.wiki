@@ -80,4 +80,4 @@ If you go into `about:config` you will find a preference `extensions.zotero.tran
 is empty by default. In this preference, you can paste a JavaScript string which will be executed for each reference
 generated in the Bib(La)TeX exporter. In this code, you have access to the reference just before it will be written out
 and cached. The documentation-in-progress for the script environment can be found
-[here](https://github.com/ZotPlus/zotero-better-bibtex/wiki/Scripting); there are also [examples on the wiki](https://github.com/ZotPlus/zotero-better-bibtex/wiki/Scripting-examples); feel free to add your own.
+[[here|Scripting API]]; there are also [[examples on the wiki|Scripting examples]]; feel free to add your own.
