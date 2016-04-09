@@ -4,7 +4,7 @@ Testing BBT is a little involved I'm afraid, but here goes:
 1. Clone BBT
 2. Make sure you have ruby 2.2 or later installed (I'm a great fan of [RVM](https://rvm.io/) for this), and run `gem install bundler && bundle update`. Depending on your build system (Linux or Mac only -- perhaps cygwin will work but I've never tried), grab a cup of water, coffee, lunch or dinner. On my i7, this takes a few minutes; on my server (which was an anemic dual-core atom when I built it 4 years ago), between 10-15.
 3. Make sure you have Node 0.12.7 or later, and run `rake npm`
-4. Be online, and run `SIGN=false rake test`
+4. Be online, and run `SIGN=false rake test`. Grab dinner (again, as the case may be).
 
 Standalone is not supported. you can set the variable `OFFLINE` to `true`, and it will not re-download things it has the first time, but I don't recommend it, as I haven't used it in a while. The build caches what it can -- it will not download Zotero afresh if it sees in the update.rdf it still has the newest version.
 
