@@ -1,7 +1,7 @@
 Testing BBT is a little involved I'm afraid, but here goes:
 
 1. Kill Firefox
-1. Clone BBT
+1. Clone BBT, and check out the submodules
 2. Make sure you have ruby 2.2 or later installed (I'm a great fan of [RVM](https://rvm.io/) for this), and run `gem install bundler && bundle update`. Depending on your build system (Linux or Mac only -- perhaps cygwin will work but I've never tried), grab a cup of water, coffee, lunch or dinner. On my i7, this takes a few minutes; on my server (which was an anemic dual-core atom when I built it 4 years ago), between 10-15.
 3. Make sure you have Node 0.12.7 or later, and run `rake npm`
 4. Be online, and run `SIGN=false rake test`. Grab dinner (again, as the case may be).
