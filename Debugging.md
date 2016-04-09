@@ -24,4 +24,4 @@ When a test fails, the test runner will leave the following artifacts:
 * `<test name>.log`, which is the javascript console log that was captured during the run
 * `<test name>.debug`, which is the Zotero debug log that was captured during the run.
 
-The Zotero debug log cannot capture everything; errors that happen before the logging system is active can only be seen by enabling [run time logging](https://www.zotero.org/support/debug_output), and the test suite doesn't handle that; anything that doesn't show up in the log, I usually replay by hand with realtime logging on, in a separate profile I created by hand.
+The Zotero debug log cannot capture everything; errors that happen before the logging system is active can only be seen by enabling [run time logging](https://www.zotero.org/support/debug_output), and the test suite doesn't handle that. Anything that doesn't show up in the log, I usually replay by hand with realtime logging on, in a separate profile I created by hand.
