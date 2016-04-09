@@ -6,7 +6,7 @@ Testing BBT is a little involved I'm afraid, but here goes:
 3. Make sure you have Node 0.12.7 or later, and run `rake npm`
 4. Be online, and run `SIGN=false rake test`
 
-Standalone is not supported. you can set the variable `OFFLINE` to `'true`, and it will not re-download things it has the first time, but I don't recommend it, as I haven't used it in a while. The build caches what it can -- it will not download Zotero afresh if it sees in the update.rdf it still has the newest version.
+Standalone is not supported. you can set the variable `OFFLINE` to `true`, and it will not re-download things it has the first time, but I don't recommend it, as I haven't used it in a while. The build caches what it can -- it will not download Zotero afresh if it sees in the update.rdf it still has the newest version.
 
 SIGN=false is *probably* not necessary as it will only actually attempt signing if it finds certain environment vars, but SIGN=false suppresses it in any case. If you don't sign (and you can't for this extension ID), the test script will set `xpinstall.signatures.required` to `false` in the test profile, so it requires a FF that supports this (45 does, 46, who knows)
 
