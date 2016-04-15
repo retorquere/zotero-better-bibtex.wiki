@@ -6,7 +6,7 @@ have hidden preferences). The defaults should just work, but here's an attempt t
 **Making any change here will drop your entire export cache.** This is usually not a problem unless you have a really large
 library, but you can read about what is involved [[here|Performance]].
 
-## Citation
+## Citation keys
 
 ### Citation command
 <!-- extensions.zotero.translators.better-bibtex.citeCommand -->
