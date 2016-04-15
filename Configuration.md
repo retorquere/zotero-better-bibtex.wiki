@@ -175,7 +175,7 @@ Determines when [[automatic exports|Push-and-Pull-Export]] are kicked off:
 * **When Idle**: export marked collections when your computer is idle. You mostly want this if your computer is
   performance-constrained (aka slow)
 
-## Debug
+## Advanced
 
 ### Extended debug logging
 <!-- extensions.zotero.translators.better-bibtex.debug -->
