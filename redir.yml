@@ -12,8 +12,6 @@ Configuration:
 - configuration
 Customized-Exports:
 - export
-Going-hardcore:
-- hardcore
 Niceties:
 - niceties
 Performance:
@@ -22,5 +20,8 @@ Push-and-Pull-Export:
 - pull-export
 Support:
 - support
-Unicode-and-Markup:
+From-Unicode-to-LaTeX-and-Back-Again:
+- Unicode-and-Markup
 - unicode
+- Going-hardcore
+- hardcore
