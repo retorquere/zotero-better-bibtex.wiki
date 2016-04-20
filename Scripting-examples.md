@@ -49,8 +49,8 @@ arXiv is a bit of an odd duck. It really isn't a journal, so it shouldn't be the
 But for arguments' sake, let's say you get the desired output by including an empty `journaltitle` field (ugh) and stuff the `arXiv:...` ID in the `pages` field (*ugh*). You could do that with the following postscript:
 
 ```
-if (this.item.arXiv) {
-  this.add({ name: 'journaltitle', bibtex: '{}' });
-  this.add({ name: 'pages', value: this.item.arXiv });
+if (this.item.arXiv.id) {
+  this.add({ name: 'pages', value: this.item.arXiv.id });
+  if (!this.has.journaltitle) { this.add({ name: 'journaltitle', bibtex: '{}' }); }
 }
 ```
