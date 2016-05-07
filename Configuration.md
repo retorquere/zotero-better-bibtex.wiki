@@ -239,7 +239,7 @@ mechanism makes sure it doesn't happen any more frequently than necessary.
 ### csquotes
 <!-- extensions.zotero.translators.better-bibtex.csquotes -->
 
-Enables [[csquotes|Unicode and Markup]] support.
+Enables [[csquotes|From Unicode to LaTeX and Back Again]] support.
 
 ### langID
 <!-- extensions.zotero.translators.better-bibtex.langID -->
