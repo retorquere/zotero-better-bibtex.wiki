@@ -52,7 +52,7 @@ if (this.item.arXiv.id) {
 }
 ```
 
-## Custom field order.
+## Custom field order
 
 Specify the ordering of the listing of fields in an exported Biblatex/Bibtex entry. Your postscript:
 
