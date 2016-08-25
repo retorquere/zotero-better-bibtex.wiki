@@ -107,6 +107,7 @@ BBT adds a few fields, flags and filter functions that JabRef (perhaps wisely) d
 - `library`: returns the name of the shared group library, or nothing if the reference is in your personal library
 - `0`: a pseudo-function that sets the citekey disambiguation postfix to numeric (-1, -2, etc, like the standard Zotero
   Bib(La)TeX translators do) rather than alphabetic (a, b, c). Does not add any text to the citekey otherwise.
+- `>X`: a pseudo-function which aborts the current pattern generation if what came before it is X characters or less (`[>0]` is a typical use. You'd typically use this with something like `[auth][>0][year]|[title][year]` which means if there's no author you get `title-year` rather than just `year`.
 
 #### Flags
 
