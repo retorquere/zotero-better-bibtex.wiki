@@ -12,7 +12,7 @@ These translators are supported by the auto-export functionality built into Bett
 
 ## Import
 
-* **Better BibTeX** exports and imports references in BibTeX format
+* **Better BibTeX** exports and imports references in Bib(La)TeX format
 
 ## AUX Scanner
 
