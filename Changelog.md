@@ -1,5 +1,8 @@
 # Change Log
 
+## [1.6.75](https://github.com/retorquere/zotero-better-bibtex/tree/1.6.75) (2016-09-13)
+[Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/1.6.74...1.6.75)
+
 ## [1.6.74](https://github.com/retorquere/zotero-better-bibtex/tree/1.6.74) (2016-09-02)
 [Full Changelog](https://github.com/retorquere/zotero-better-bibtex/compare/1.6.73...1.6.74)
 
