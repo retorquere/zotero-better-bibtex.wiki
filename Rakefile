@@ -16,7 +16,7 @@ class Site
 
     @branch ||= 'master'
     @dir = @subdir ? File.join(@clone, @subdir) : @clone
-    @subsite = @subsite ? '/' + @subsite : ''
+    @subsite = @subsite ? '/' + @subsite + '/' : ''
     @redirects = File.file?('redir.yml') ? YAML::load_file('redir.yml') : {}
   end
 
@@ -48,7 +48,7 @@ class Site
     open(target, 'w'){|tgt|
       header = {
         'title' => title || 'Better BibTeX',
-        'redirect_from' => (@redirects[File.basename(src, File.extname(src))] || []).collect{|to| "#{@subsite}/#{to}.html"}
+        'redirect_from' => (@redirects[File.basename(src, File.extname(src))] || []).collect{|to| "#{@subsite}#{to}.html"}
       }
       case header['redirect_from'].length
       when 0 then header.delete('redirect_from')
@@ -107,9 +107,9 @@ end
 task :publish do
   Site.new(
     repo: 'git@github.com:retorquere/zotero-better-bibtex.git',
-    clone: 'retorquere',
+    clone: 'bbt',
     branch: 'gh-pages',
-    subsite: 'zotero-better-bibtex'
+    #subsite: 'zotero-better-bibtex'
   ).publish
   Site.new(
     repo: 'git@github.com:ZotPlus/ZotPlus.github.io.git',
