@@ -30,7 +30,7 @@ editors/processors, I'm pragmatic about implementing what works.
 
 # Niceties
 
-* [Cite as you Write] for text-based editors such as Vi (or emacs, if you swing that way), and several others
+* [[Cite as you Write]] for text-based editors such as Vi (or emacs, if you swing that way), and several others
 * Integration with **[[Report Customizer|Citation-Keys]]**
 * Integration with **[[Zotfile|Citation-Keys]]**
 * **[[Customized Exports]]**
