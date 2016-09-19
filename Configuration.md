@@ -104,7 +104,7 @@ determines how two-part names (that is, names specified in separate `last name` 
 When enabled, `Gogh`, `Rembrandt van` will be exported (roughly) to `author = {van Gogh, Rembrandt}`. This is not
 always desirable, so you can disable this, in which case you will get (roughly) `author = {Gogh, Rembrandt van}`
 
-### Fields to omit from export (comma-separated) (default: )
+### Fields to omit from export (comma-separated) (default: `empty`)
 
 If there are some fields you don't want in your bibtex files (such as `note` for example), add a
 list of them here, separated by comma's.
@@ -168,58 +168,58 @@ For those who are curious about what the "Clear/Generate BibTeX key" right-click
 you if you are doing this on more than 10 (default) at the same time, to prevent your curiosity from changing
 all your citation keys at once.
 
-### Postscript (default: )
+### Postscript (default: `empty`)
 
 Snippet of javascript to run [[after each BibTeX generation|Push-and-Pull-Export]].
 
 ## Hidden preferences
 
-### extensions.zotero.translators.better-bibtex.langID
+### extensions.zotero.translators.better-bibtex.langID (default: babel)
 
 Switches between `babel` and `polyglossia`, except I haven't gotten around to polyglossia yet.
 
-### extensions.zotero.translators.better-bibtex.autoAbbrevStyle
+### extensions.zotero.translators.better-bibtex.autoAbbrevStyle (default: `empty`)
 
 Select the style for auto-abbreviation.
 
-### extensions.zotero.translators.better-bibtex.autoExportIdleWait
+### extensions.zotero.translators.better-bibtex.autoExportIdleWait (default: 10)
 
 Number of seconds to wait after your system goes idle before kicking off auto-exports.
 
-### extensions.zotero.translators.better-bibtex.cacheFlushInterval
+### extensions.zotero.translators.better-bibtex.cacheFlushInterval (default: 5)
 
 How often the Better BibTeX database should be saved to disk. Defaults to once every 5 seconds. Note that
 your database is always saved when your computer goes idle, or when you exit Zotero.
 
-### extensions.zotero.translators.better-bibtex.confirmCacheResetSize
+### extensions.zotero.translators.better-bibtex.confirmCacheResetSize (default: 1000)
 
 On upgrading to a new version, Better BibTeX drops your cache to make sure you get the latest export
 implementation. For large libraries, this may be undesirable because Better BibTeX updates frequently, and export on an empty
 cache is really slow. If you have more than N entries in your cache, you will be asked if you want to keep the cache (and forego
 the benefits of the upgrade until the relevant entries change to change their cache).
 
-### extensions.zotero.translators.better-bibtex.caching
+### extensions.zotero.translators.better-bibtex.caching (default: true)
 
 You really want this on. Better BibTeX has a very involved process of generating BibTeX output, and the
 caching mechanism makes sure it doesn't happen any more frequently than necessary.
 
-### extensions.zotero.translators.better-bibtex.csquotes
+### extensions.zotero.translators.better-bibtex.csquotes (default: `empty`)
 
 Enables [[csquotes|From Unicode to LaTeX and Back Again]] support.
 
-### extensions.zotero.translators.better-bibtex.skipWords
+### extensions.zotero.translators.better-bibtex.skipWords (default: a,ab,aboar...)
 
 list of words to skip in title when generating citation keys
 
-### extensions.zotero.translators.better-bibtex.tests
+### extensions.zotero.translators.better-bibtex.tests (default: `empty`)
 
 Unit tests to run
 
-### extensions.zotero.translators.better-bibtex.jabrefGroups
+### extensions.zotero.translators.better-bibtex.jabrefGroups (default: true)
 
 Export JabRef groups for collections.
 
-### extensions.zotero.translators.better-bibtex.defaultDateParserLocale
+### extensions.zotero.translators.better-bibtex.defaultDateParserLocale (default: `empty`)
 
 The Better BibTeX date parser uses locale hints when provided with ambiguous dates such as 1/2/2008 (which is
 either 1st of February, or 2nd of Januari). Better BibTeX will first look at the language specified in your reference and
@@ -227,14 +227,14 @@ fall back to your system locale otherwise, but if you add a language code here, 
 `en-GB` here myself as I generally prefer the en-US locale for my systems, but not the wacky idea of date formatting
 that comes with it.
 
-### extensions.zotero.translators.better-bibtex.titleCaseLowerCase
+### extensions.zotero.translators.better-bibtex.titleCaseLowerCase (default: about abov...)
 
 List of words to keep lowercase when applying title casing.
 
-### extensions.zotero.translators.better-bibtex.jurismPreferredLanguage
+### extensions.zotero.translators.better-bibtex.jurismPreferredLanguage (default: zh-alalc97)
 
 When language alternates are present in Juris-M, this is the language BBT will pick.
 
-### extensions.zotero.translators.better-bibtex.qualityReport
+### extensions.zotero.translators.better-bibtex.qualityReport (default: false)
 
 Generate quality reports for exported references.
