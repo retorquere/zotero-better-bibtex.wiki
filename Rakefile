@@ -105,6 +105,10 @@ class Site
 end
 
 task :publish do
+  sh "git pull"
+  sh "git add *.md"
+  sh "git commit -m updates"
+  sh "git push"
   Site.new(
     repo: 'git@github.com:retorquere/zotero-better-bibtex.git',
     clone: 'bbt',
