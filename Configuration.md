@@ -28,7 +28,7 @@ Set the pattern used to generate citation keys. The format of the keys is docume
 
 ### Force citation key to ASCII (default: true)
 
-If you have deviated from the default citation key format pattern by [[specifycing your own|Citation-Keys]], you may
+If you have deviated from the default citation key format pattern by [[specifying your own|Citation-Keys]], you may
 wind up with non-ASCII characters in your citation keys. You can prevent that using the `fold` function at the
 appropriate place in your pattern, but checking this checkbox will just apply `fold` to all your keys.
 
@@ -112,7 +112,7 @@ list of them here, separated by comma's.
 ### Add URLs to BibTeX export (default: off)
 
 BibLaTeX supports urls in your references natively; BibTeX does not. For this reason, URLs are
-omitted from BibTeX exports by default. Using this setting you can have them added to your exports either in a note
+omitted from BibTeX exports by default. Using this setting you can have them added to your exports either in a `note`
 field (not as clean, but compatible with BibTeX out of the box), or in an `url` field (requires extra packages to be loaded,
 or bibtex will error out).
 
@@ -147,8 +147,8 @@ entry to be exported without any translation.
 
 ### Add '%b' to the Zotfile pattern generator (requires restart) (default: true)
 
-Adds a '%b' formatter to Zotfile which retrieves the BibTeX citation key. This is going to be depreated
-soon, as it's much safare to have this done on the ZotFile side
+Adds a '%b' formatter to Zotfile which retrieves the BibTeX citation key. This is going to be deprecated
+soon, as it's much safer to have this done on the ZotFile side.
 
 ### Re-scan pinned citekeys after restart (default: true)
 
@@ -170,7 +170,7 @@ all your citation keys at once.
 
 ### Postscript (default: `empty`)
 
-Snippet of javascript to run [[after each BibTeX generation|Push-and-Pull-Export]].
+Snippet of javascript to run [[after each reference generation|Scripting]].
 
 ## Hidden preferences
 
