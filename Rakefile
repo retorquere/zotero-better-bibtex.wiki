@@ -107,8 +107,8 @@ end
 task :publish do
   sh "git pull"
   sh "git add *.md"
-  sh "git commit -m updates"
-  sh "git push"
+  sh "git commit -m updates || true"
+  sh "git push || true"
   Site.new(
     repo: 'git@github.com:retorquere/zotero-better-bibtex.git',
     clone: 'bbt',
