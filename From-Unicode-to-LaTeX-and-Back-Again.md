@@ -48,7 +48,7 @@ be in sentence case, so BBT doesn't touch those.
 
 Bib(La)TeX be crazy.
 
-# You are a hardcore LaTeX user!
+## You are a hardcore LaTeX user!
 
 * You can add literal LaTeX anywhere in your reference by surrounding it with &lt;pre&gt;....&lt;/pre&gt; tags. BBT will
   convert to/from unicode and (un)escape where required but will pass whatever is enclosed in the pre tags unchanged.
