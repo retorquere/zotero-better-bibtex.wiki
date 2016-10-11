@@ -54,8 +54,6 @@ as it *is* OK for the styles to change casing for those, depending on the style 
 than dialup` would output to `I Like {{ISDN}} Heaps Better than Dialup`. Apparently non-English titles are supposed to
 be in sentence case, so BBT doesn't touch those.
 
-Bib(La)TeX be crazy.
-
 You can steer this process somewhat by enclosing the parts you don't want case manipulation on in `<span
 class="nocase">...</span>`. Anything between those won't be touched by Zotero or BBT. This is formally supported by
 Zotero and will work in the Word/LibreOffice plugins as well as in the BibTeX export. This will be required for words
@@ -85,6 +83,7 @@ The double-bracing is the only unambiguous rule I could could construct that con
 
 Bib(La)TeX provides a never-ending stream of edge cases, which BBT tries to decide algorithmically. I try to keep the resulting file as pretty as I can (I'm sensitive to the aesthetics myself), but the target is best described as "given reasonable input, generate well-rendering output", and reasonable in this case will have to include "follows Zotero recommendations for storing references".
 
+Bib(La)TeX be crazy.
 
 ## You are a hardcore LaTeX user!
 
