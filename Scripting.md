@@ -13,7 +13,7 @@ The postscript should be a `javascript` snippet. You can access the data with fo
 
   e.g. access the date in zotero item `this.item.date`.
 
-- `this.has` is just a dictionary of fields for output.
+- `this.has` is a dictionary of fields for output.
 
   e.g. access the year in output `this.has.year`
 
