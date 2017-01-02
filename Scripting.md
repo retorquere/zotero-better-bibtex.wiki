@@ -9,6 +9,7 @@ and cached. There is an API to do this, and it's fairly stable, but usually you 
 The postscript should be a `javascript` snippet. You can access the data with following objects or functions.
 
 - `this` is the BibTeX reference you are building, and the reference has a number of fields.
+- `this.fields`
 - `this.item` is the Zotero item that's the source of the reference. 
 
   e.g. access the date in zotero item `this.item.date`.
