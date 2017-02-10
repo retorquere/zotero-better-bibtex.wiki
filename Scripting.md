@@ -12,7 +12,34 @@ here (it's how the examples got here). Postscripts are available in 4 of the tra
 4. BetterCSLYAML
 
 You can (and totally should) check in which translator your postscript is running, which you can do by testing for
-`Translator.<id>` where `<id>` is one of these four names. If you don't, you'll probably be OK, as in the
+`Translator.<id>` where `<id>` is one of these four names, using something like
+
+```
+if (Translator.BetterBibLaTeX) {
+  ...
+}
+```
+
+or alternately on the full name using a switch
+
+```
+switch (Translator.header.label) {
+  case 'Better BibLaTeX':
+    ...
+    break;
+  case 'Better BibTeX':
+    ...
+    break;
+  case 'Better CSL JSON':
+    ...
+    break;
+  case 'Better CSL YAML':
+    ...
+    break;
+}
+```
+
+If you don't, you'll probably be OK, as in the
 `BetterBib(La)TeX` context you will typically access `this`, which will be `null` in the `BetterCSL(JSON|YAML)` context,
 and in the `BetterCSL(JSON|YAML)` context, you will typically access `csl` or `item`, which will be `null` in the
 `BetterBib(La)TeX` context, which will cause an error to be raised and processing to be stopped. As postscript failures
