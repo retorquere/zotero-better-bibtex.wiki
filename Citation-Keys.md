@@ -52,8 +52,8 @@ A common pattern is `[auth:lower][year]`, which means
 3. a letter postfix in case of a clash (this part is always added, you can't disable it)
 
 The default key pattern is `[zotero]`, which implements the key generator of the standard Bib(La)TeX exporters (even
-though having underscores in your keys is not handled gracefully by all versions of LaTeX's bibliography processors) in
-order to ease migration from existing exports.
+though it will readily generate citation keys not supported by LaTeX's bibliography processors) in
+order to ease migration from existing exports for people who previously used the standard Zotero Bib(La)TeX exports.
 
 **note that changing the pattern will cause all your non-fixed keys to be regenerated**
 
