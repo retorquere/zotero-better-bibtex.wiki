@@ -45,9 +45,8 @@ BBT also implements a new citekey generator for those entries that don't have on
 the [JabRef key formatting syntax](http://jabref.sourceforge.net/help/LabelPatterns.php) in the Better BibTeX
 preferences (you can get there via the Zotero preferences, or by clicking the Better BibTeX "Preferences" button in the addons pane.
 
-The default key pattern is `[zotero]`, which implements the key generator of the standard Bib(La)TeX exporters (even
-though it will readily generate citation keys not supported by LaTeX's bibliography processors) in
-order to ease migration from existing exports for people who previously used the standard Zotero Bib(La)TeX exports. Using the `[zotero]` pattern inherits all the problems of the standard Zotero citekey generation except one; where Zotero will, by default, generate duplicate keys if you export overlapping parts of your library, BBT will not. That said, don't use the `[zotero]` pattern unless you already have a lot of papers that rely on those keys.
+The default key pattern is `[zotero]`, which implements the key generator of the standard Bib(La)TeX exporters in
+order to ease migration from existing exports for people who previously used the standard Zotero Bib(La)TeX exports. **I would strongly recommend setting a different pattern**, because Zotero's key generator has a number of problems, including readily generating citation keys not supported by LaTeX's bibliography processors. Using the `[zotero]` pattern inherits all the problems of the standard Zotero citekey generation except one; where Zotero will, by default, generate duplicate keys if you export overlapping parts of your library, BBT will not. That said, **don't use the `[zotero]` pattern** unless you already have a lot of papers that rely on those keys.
 
 A common pattern is `[auth:lower][year]`, which means
 
