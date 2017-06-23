@@ -40,7 +40,7 @@ switch (Translator.header.label) {
 ```
 
 In the `BetterBib(La)TeX` context you will typically access `this`, which will
-be `null` in the `BetterCSL(JSON|YAML)` context. In the `BetterBib(La)TeX` context, your Bib(La)TeX reference being built is
+be undefined in the `BetterCSL(JSON|YAML)` context. In the `BetterBib(La)TeX` context, your Bib(La)TeX reference being built is
 available as both `this` and `reference`; the source Zotero item is available both as `this.item` and `item`. In the `BetterCSL(JSON|YAML)` context,
 the CSL object being built is available as `reference` and the the source Zotero item is available as `item`.
 
