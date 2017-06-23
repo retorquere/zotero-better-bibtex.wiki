@@ -71,7 +71,7 @@ In `BetterBibLaTeX` and `BetterBibTeX`,
 
 In `BetterCSLJSON` and `BetterCSLYAML`:
 
-- `csl` is the CSL object being built. Any changes made to this object will directly change the CSL object being output.
+- `reference` is the CSL object being built. Any changes made to this object will directly change the CSL object being output.
 - `item` is the Zotero reference it's being built from.
 
 ## Add accessdate, url for BibTeX
