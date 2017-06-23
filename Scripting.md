@@ -39,14 +39,17 @@ switch (Translator.header.label) {
 }
 ```
 
-If you don't, you'll probably be OK, as in the
-`BetterBib(La)TeX` context you will typically access `this`, which will be `null` in the `BetterCSL(JSON|YAML)` context,
-and in the `BetterCSL(JSON|YAML)` context, you will typically access `csl` or `item`, which will be `null` in the
-`BetterBib(La)TeX` context, which will cause an error to be raised and processing to be stopped. As postscript failures
-are only logged but are not fatal, this should mean you'd typically be OK having no tests. This is great because you may
-have postscripts that pre-date CSL support. But please fix your postscripts.
+If you don't, you'll probably be OK, as in the `BetterBib(La)TeX` context you will typically access `this`, which will
+be `null` in the `BetterCSL(JSON|YAML)` context. In the `BetterBib(La)TeX` context, your Bib(La)TeX reference being built is
+available as both `this` and `reference`; the source Zotero item is available both as `this.item` and `item`. In the `BetterCSL(JSON|YAML)` context,
+the CSL object being built is available as `reference` and the the source Zotero item is available as `item`. You should
+really test for the translator context in your postscripts. 
 
-## The API
+If you have postscripts that pre-date CSL support, you will probably be using `this.<something>` in your
+existing postscripts, which will make the script will non-fatally error out. So you're very probably good to go as-is.
+But please fix your postscripts to test for the translator context.
+
+## The API (for the Better Bib(La)TeX context)
 
 The postscript should be a `javascript` snippet. You can access the data with following objects or functions.
 
