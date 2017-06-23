@@ -39,13 +39,13 @@ switch (Translator.header.label) {
 }
 ```
 
-If you don't, you'll probably be OK, as in the `BetterBib(La)TeX` context you will typically access `this`, which will
+In the `BetterBib(La)TeX` context you will typically access `this`, which will
 be `null` in the `BetterCSL(JSON|YAML)` context. In the `BetterBib(La)TeX` context, your Bib(La)TeX reference being built is
 available as both `this` and `reference`; the source Zotero item is available both as `this.item` and `item`. In the `BetterCSL(JSON|YAML)` context,
-the CSL object being built is available as `reference` and the the source Zotero item is available as `item`. You should
-really test for the translator context in your postscripts. 
+the CSL object being built is available as `reference` and the the source Zotero item is available as `item`.
 
-If you have postscripts that pre-date CSL support, you will probably be using `this.<something>` in your
+You should
+really test for the translator context in your postscripts. If you don't because you have a postscript that pre-date CSL support, you will probably be using `this.<something>` in your
 existing postscripts, which will make the script will non-fatally error out. So you're very probably good to go as-is.
 But please fix your postscripts to test for the translator context.
 
