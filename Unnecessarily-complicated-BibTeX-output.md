@@ -44,7 +44,7 @@ you meant it to be there, and you want BibTeX to leave it alone no matter what. 
 wraps those (strings of) words in those double braces. This is to let BibTeX know that `ISDN` may not be changed to
 `isdn` or `Isdn`, regardless of the bibliography style in play.
 
-The simplest approach would be to wrap title fields in extra braces as a whole, and some sites will erroneouslyi
+The simplest approach would be to wrap title fields in extra braces as a whole, and some sites will erroneously
 recommend doing so (looking at you here MIT librarians). But there are styles do need to recapitalize parts of the
 title (for example to selectively downcase the titlecasing), and having the whole field so wrapped interferes with that. So Better BibTeX wraps individual words -- or strings
 of those words -- that have capitals in them with double braces.
