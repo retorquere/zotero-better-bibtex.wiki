@@ -62,9 +62,11 @@ processor](https://github.com/juris-m/citeproc-js/issues) which BBT and Zotero u
 you don't generally use Zotero for bibliographies but just for reference management, you can turn on the hidden
 preference
 [extensions.zotero.translators.better-bibtex.suppressTitleCase](https://github.com/retorquere/zotero-better-bibtex/wiki/Configuration#extensionszoterotranslatorsbetter-bibtexsuppresstitlecase)
-to keep BBT from applying title-casing. Brace protection cannot be turned off. But take note that if you do this, the
+to keep BBT from applying title-casing, but take note that if you do this, the
 bibliographies you get from Zotero and the bibliograhies you get through Bib(La)TeX will differ, and you can't complain
-about this.
+about this. Brace protection cannot be turned off.
+
+## Why the double braces?
 
 But why then the double-braces (`{{...}}`) rather than the commonly recommended single braces (`{...}`)?
 
