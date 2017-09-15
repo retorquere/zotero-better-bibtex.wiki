@@ -9,6 +9,4 @@ For standalone Zotero, do the following:
 4. Choose .xpi that you've just downloaded, click 'Install'
 5. Restart Zotero
 
-Note: BBT does not yet work with Zotero 5. See [here](https://github.com/retorquere/zotero-better-bibtex/issues/555#issuecomment-315678409) for updates.
-
-[BBT for Zotero 5 Testing Builds](https://github.com/retorquere/zotero-better-bibtex/releases/tag/builds)
+BBT for Zotero 5 is underway. See [here](https://github.com/retorquere/zotero-better-bibtex/issues/555#issuecomment-315678409) for updates and downloads.
