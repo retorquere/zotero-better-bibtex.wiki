@@ -22,7 +22,8 @@ Dave Smith has gracefully written [instructions](http://davepwsmith.github.io/ac
 
 ### Linux
 
-Emma Reisz has gracefully written [instructions and scripts](https://emmareisz.github.io/zotpicknix/) for setting up CAYW on Linux.
+- Emma Reisz has gracefully written [instructions and scripts](https://emmareisz.github.io/zotpicknix/) for setting up CAYW on Linux.
+- ConorIA has more versatile solution called [zotero4overleaf](https://gitlab.com/ConorIA/shell-scripts/tree/master/zotero4overleaf), which was inspired by Emma's scripts.
 
 ## DIY
 
