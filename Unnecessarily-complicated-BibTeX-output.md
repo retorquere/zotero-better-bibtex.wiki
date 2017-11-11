@@ -57,8 +57,7 @@ be in sentence case, so BBT doesn't touch those.
 You can steer this process somewhat by enclosing the parts you don't want case manipulation on in `<span
 class="nocase">...</span>`. Anything between those won't be touched by Zotero or BBT. This is formally supported by
 Zotero and will work in the Word/LibreOffice plugins as well as in the BibTeX export. This will be required for words
-you wish to always keep lowercase, for example, or to work around [bugs in the citation
-processor](https://github.com/juris-m/citeproc-js/issues) which BBT and Zotero use for (a.o.) title-casing.  Also, if
+you wish to always keep lowercase, for example.  Also, if
 you don't generally use Zotero for bibliographies but just for reference management, you can turn on the hidden
 preference
 [extensions.zotero.translators.better-bibtex.suppressTitleCase](https://github.com/retorquere/zotero-better-bibtex/wiki/Configuration#extensionszoterotranslatorsbetter-bibtexsuppresstitlecase)
