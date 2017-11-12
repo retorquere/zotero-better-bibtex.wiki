@@ -1,7 +1,4 @@
-After the initial installation, the plugin will auto-update to newer releases, so you should need to perform the process described here only once. Install by downloading the [last release for Zotero 4](https://github.com/retorquere/zotero-better-bibtex/releases/tag/1.6.100). If you are not prompted with a Firefox installation dialog then double-click the
-downloaded xpi; Firefox ought to start and present you with the installation dialog.
-
-For standalone Zotero, do the following:
+Install by downloading the [latest release](https://github.com/retorquere/zotero-better-bibtex/releases/latest), and then:
 
 1. In the main menu go to Tools > Add-ons
 2. Select 'Extensions'
@@ -9,4 +6,6 @@ For standalone Zotero, do the following:
 4. Choose .xpi that you've just downloaded, click 'Install'
 5. Restart Zotero
 
-BBT for Zotero 5 is underway. See [here](https://github.com/retorquere/zotero-better-bibtex/issues/555#issuecomment-315678409) for updates and downloads.
+After the initial installation, the plugin will auto-update to newer releases, so you should need to perform the process described here only once. 
+
+The [last release for Zotero 4](https://github.com/retorquere/zotero-better-bibtex/releases/tag/1.6.100) is still available, but is no longer supported. Please do not open issues for any Zotero 4 version.
