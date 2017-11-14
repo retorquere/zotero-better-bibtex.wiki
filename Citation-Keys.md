@@ -127,8 +127,7 @@ BBT adds a few fields, flags and filter functions that JabRef (perhaps wisely) d
   If you want to strip words like 'Jr.' from names, you could use something like `[auth:nopunct:skipwords:fold]` after adding `jr` to the skipWords list.
   Note that this filter is always applied if you use `title` (which is different from `Title`) or `shorttitle`.
 - `select`: selects words from the value passed in. The format is `select,start,number` (1-based), so `select,1,4`
-  would select the first four words. It is important to note that `select' works only on values that have the words
-  separated by whitespace, so the caveat below applies.
+  would select the first four words. If `number` is not given, all words from `start` to the end of the list are selected. It is important to note that `select' works only on values that have the words separated by whitespace, so the caveat below applies.
 - `ascii`: removes all non-ascii characters
 - `fold`: tries to replace diacritics with ascii look-alikes. Removes non-ascii characters it cannot match
 - `alphanum`: clears out everything but unicode alphanumeric characters (unicode character classes `L` and `N`)
