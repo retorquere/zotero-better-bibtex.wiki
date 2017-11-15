@@ -17,7 +17,7 @@ There's a more technical explanation below, but the TL;DR version is that you wa
 to get it over with, export your entire library (once, no need to tick 'Keep Updated') using the 'Better BibTeX' format
 and go grab coffee (or lunch, depending on the size of your library). After that, things should be *much* better.
 
-Here are some numbers from a recent test with a library consisting of 1241 references with 284 attachments (the attachments are only linked to, not exported):
+Here are some numbers from a test with a library consisting of 1241 references with 284 attachments (the attachments are only linked to, not exported):
 
 | Exporter                    |                      |
 | --------------------        | -------------------- |
