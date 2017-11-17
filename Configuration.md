@@ -53,12 +53,24 @@ reference but not pinned there. Neither are ideal, you just get to pick your poi
 * Change the non-pinned key by adding a postfix character. This means the citation key changes which could be problematic for existing papers.
 * Keep the non-pinned key as-is. This means your library now has duplicate keys.
 
+Options:
+* postfixed (causes key changes)
+* kept (causes key duplicates)
+
 ### QuickCopy format
 
 default: `LaTeX`
 
 Used for drag-and-drop/quick copy citations. You can select the output format here: LaTeX (in
 combination with the Citation command preference), Pandoc, or Org-mode
+
+Options:
+* LaTeX
+* Cite Keys
+* Pandoc
+* Org-mode
+* Atom (https://atom.io/packages/zotero-citations)
+* GitBook
 
 ## Export
 
@@ -67,6 +79,11 @@ combination with the Citation command preference), Pandoc, or Org-mode
 default: `both`
 
 Does what it says on the tin, really. If a reference has both a DOI and an URL, you can choose to have them both exported, or either one of them.
+
+Options:
+* both
+* DOI
+* URL
 
 ### Export BibLaTeX as ASCII
 
@@ -111,12 +128,22 @@ omitted from BibTeX exports by default. Using this setting you can have them add
 field (not as clean, but compatible with BibTeX out of the box), or in an `url` field (requires extra packages to be loaded,
 or bibtex will error out).
 
+Options:
+* no
+* in a note field
+* in an url field
+
 ### Include JabRef-specific metadata:
 
 default: `no`
 
 Export JabRef-specific information such as groups for collections and timestamps. zero means disable, "3" means format 3, which is (IMO) opinion better
    but depracated (but JabRef will read it for the foreseeable future), "4" means the new format.
+
+Options:
+* no
+* for JabRef 3
+* for JabRef 4
 
 ### Include comments about potential problems with the references
 
@@ -152,6 +179,11 @@ Determines when [[automatic exports|Push-and-Pull-Export]] are kicked off:
 * disable automatic exports (but still marks them when changes occur)
 * export whenever a reference in the export changes/is added/is removed
 * export marked collections when your computer is idle. You mostly want this if your computer is performance-constrained (aka slow)
+
+Options:
+* Disabled
+* On Change
+* When Idle
 
 ## Advanced
 
