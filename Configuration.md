@@ -55,7 +55,7 @@ reference but not pinned there. Neither are ideal, you just get to pick your poi
 
 ### QuickCopy format
 
-default: `"latex"`
+default: `LaTeX`
 
 Used for drag-and-drop/quick copy citations. You can select the output format here: LaTeX (in
 combination with the Citation command preference), Pandoc, or Org-mode
@@ -80,13 +80,6 @@ simply more pleasing to have things like accented characters translated to their
 default: `on`
 
 BibTeX has really spotty Unicode support, so you generally want this on. It will translate things like accented characters to their equivalent LaTeX constructs on export.
-
-### Omit title and mimetype for attachments
-
-default: `off`
-
-By default, Better BibTeX will export attachments including a title and their mimetype, in a format supported by JabRef.
-Many but not all BibTeX managers support this format, but if yours (like emacs ebib) doesn't, enable this to export only the filename.
 
 ### Assume single-word strings to be externally-defined @string vars, and thus not surrounded by braces
 
@@ -117,6 +110,19 @@ BibLaTeX supports urls in your references natively; BibTeX does not. For this re
 omitted from BibTeX exports by default. Using this setting you can have them added to your exports either in a `note`
 field (not as clean, but compatible with BibTeX out of the box), or in an `url` field (requires extra packages to be loaded,
 or bibtex will error out).
+
+### Include JabRef-specific metadata:
+
+default: `no`
+
+Export JabRef-specific information such as groups for collections and timestamps. zero means disable, "3" means format 3, which is (IMO) opinion better
+   but depracated (but JabRef will read it for the foreseeable future), "4" means the new format.
+
+### Include comments about potential problems with the references
+
+default: `off`
+
+Generate quality reports for exported references.
 
 ### Use BibLaTeX extended name format (requires biblatex 3.5)
 
@@ -173,7 +179,8 @@ All are prefixed with `extensions.zotero.translators.better-bibtex.` in the tabl
 
 default: `""`
 
-Select the style for auto-abbreviation.
+Select the style for auto-abbreviation. Only applicable to Juris-M; in Zotero, the style for automatic
+abbreviation is not configurable.
 
 ### autoExportIdleWait
 
@@ -200,34 +207,11 @@ default: `"a,ab,aboard,about,above,across,after,against,al,along,amid,among,an,a
 
 list of words to skip in title when generating citation keys
 
-### jabrefFormat
-
-default: `4`
-
-Export JabRef-specific information such as groups for collections and timestamps. zero means disable, "3" means format 3, which is (IMO) opinion better
-   but depracated (but JabRef will read it for the foreseeable future), "4" means the new format.
-
-### defaultDateParserLocale
-
-default: `""`
-
-The Better BibTeX date parser uses locale hints when provided with ambiguous dates such as 1/2/2008 (which is
-either 1st of February, or 2nd of Januari). Better BibTeX will first look at the language specified in your reference and
-fall back to your system locale otherwise, but if you add a language code here, this will be used as a fallback. I use
-`en-GB` here myself as I generally prefer the en-US locale for my systems, but not the wacky idea of date formatting
-that comes with it.
-
 ### jurismPreferredLanguage
 
 default: `""`
 
 When language alternates are present in Juris-M, this is the language BBT will pick.
-
-### qualityReport
-
-default: `off`
-
-Generate quality reports for exported references.
 
 ### biblatexExtendedDateFormat
 
