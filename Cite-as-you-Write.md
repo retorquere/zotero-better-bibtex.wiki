@@ -44,9 +44,9 @@ The following formats are available:
 * `mmd`: MultiMarkdown
 * `pandoc`. Accepts additional URL parameter `brackets`; any non-empty value surrounds the citation with brackets
 * `asciidoctor-bibtex`
-* `scannable-cite`
-* `formatted-citation`
-* `formatted-bibliography`
+* `scannable-cite` for the [ODF scanner](https://zotero-odf-scan.github.io/zotero-odf-scan/)
+* `formatted-citation`: output formatted citation as per the current Zotero quick-export setting, if it is set to a citation style, and not an export format
+* `formatted-bibliography`: output formatted bibliography as per the current Zotero quick-export setting, if it is set to a citation style, and not an export format
 * `translate` invokes a Zotero export translator. Extra URL parameters allowed:
   *  `translator`: stripped name of one of the BBT translators (lowercased, remove 'better', and only the letters, e.g.  `biblatex` or `csljson`), or a translator ID. Defaults to `biblatex`.
   * `exportNotes`: set to `true` to export notes
