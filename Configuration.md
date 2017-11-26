@@ -6,11 +6,9 @@ Any edits made directly in this file will be overwritten the next time it is gen
 
 The Better BibTeX Configuration can be found under the regular Zotero preferences pane, tab 'Better Bib(La)TeX'.
 
-The configuration of Better BibTeX is a little baroque compared to the standard Zotero Bib(La)TeX exporters (which
-only have hidden preferences). The defaults should just work, but here's an attempt to describe what they do.
+The configuration of Better BibTeX is a little baroque compared to the standard Zotero Bib(La)TeX exporters (which only have hidden preferences). The defaults should just work, but here's an attempt to describe what they do.
 
-**Making any change here will drop your entire export cache.** This is usually not a problem unless you have a
-really large library, but you can read about what is involved [[here|Performance]].
+**Making any change here will drop your entire export cache.** This is usually not a problem unless you have a really large library, but you can read about what is involved [[here|Performance]].
 
 ## Citation keys
 
@@ -18,10 +16,7 @@ really large library, but you can read about what is involved [[here|Performance
 
 default: `"cite"`
 
-Used for drag-and-drop/quick copy citations. In the Zotero "Export" pane, choose, "Better BibTeX
-Quick Copy" as the default export format for quick copy, then set the desired LaTeX citation
-command here. If you set this to `citep`, drag-and-drop citations will yield
-`\citep{key1,key2,...}`
+Used for drag-and-drop/quick copy citations. In the Zotero "Export" pane, choose, "Better BibTeX Quick Copy" as the default export format for quick copy, then set the desired LaTeX citation command here. If you set this to `citep`, drag-and-drop citations will yield `\citep{key1,key2,...}`
 
 ### Surround Pandoc citations with brackets
 
@@ -35,13 +30,11 @@ default: `"[auth][shorttitle][year]"`
 
 Set the pattern used to generate citation keys. The format of the keys is documented [[here|Citation-Keys]].
 
-### Force citation key to ASCII
+### Force citation key to plain text
 
 default: `on`
 
-If you have deviated from the default citation key format pattern by [[specifying your own|Citation-Keys]], you may
-wind up with non-ASCII characters in your citation keys. You can prevent that using the `fold` function at the
-appropriate place in your pattern, but checking this checkbox will just apply `fold` to all your keys.
+If you have deviated from the default citation key format pattern by [[specifying your own|Citation-Keys]], you may wind up with non-ASCII characters in your citation keys. You can prevent that using the `fold` function at the appropriate place in your pattern, but checking this checkbox will just apply `fold` to all your keys.
 
 ### On conflict, non-pinned keys will be
 
@@ -80,14 +73,13 @@ Options:
 * DOI
 * URL
 
-### Export BibLaTeX as ASCII
+### Export unicode as plain-text latex commands
 
 default: `off`
 
-BibLaTeX actually has really good Unicode support, so you generally want this off. But for some geezers such as me it is
-simply more pleasing to have things like accented characters translated to their equivalent LaTeX constructs on export.
+BibLaTeX actually has really good Unicode support, so you generally want this off. But for some geezers such as me it is simply more pleasing to have things like accented characters translated to their equivalent LaTeX constructs on export.
 
-### Export BibTeX as ASCII
+### Export unicode as plain-text latex commands (recommended)
 
 default: `on`
 
@@ -97,16 +89,13 @@ BibTeX has really spotty Unicode support, so you generally want this on. It will
 
 default: `off`
 
-When enabled, single-word strings will be assumed to be externally-defined @string vars, and thus not
-surrounded by braces. If you don't know what this means, leave it off.
+When enabled, single-word strings will be assumed to be externally-defined @string vars, and thus not surrounded by braces. If you don't know what this means, leave it off.
 
 ### Disregard name prefixes when sorting
 
 default: `off`
 
-Name handling is a lot more complex than I had ever thought it to be. A *lot* more complex. BibTeX has
-really limited ways of dealing with names with particles (van, von, de, etc). If you turn this on, BBT
-will add code to have `van Gogh` sorted under `Gogh`.
+Name handling is a lot more complex than I had ever thought it to be. A *lot* more complex. BibTeX has really limited ways of dealing with names with particles (van, von, de, etc). If you turn this on, BBT will add code to have `van Gogh` sorted under `Gogh`.
 
 ### Fields to omit from export (comma-separated)
 
@@ -118,10 +107,7 @@ If there are some fields you don't want in your bibtex files (such as `note` for
 
 default: `no`
 
-BibLaTeX supports urls in your references natively; BibTeX does not. For this reason, URLs are
-omitted from BibTeX exports by default. Using this setting you can have them added to your exports either in a `note`
-field (not as clean, but compatible with BibTeX out of the box), or in an `url` field (requires extra packages to be loaded,
-or bibtex will error out).
+BibLaTeX supports urls in your references natively; BibTeX does not. For this reason, URLs are omitted from BibTeX exports by default. Using this setting you can have them added to your exports either in a `note` field (not as clean, but compatible with BibTeX out of the box), or in an `url` field (requires extra packages to be loaded, or bibtex will error out).
 
 Options:
 * no
@@ -149,10 +135,7 @@ Generate quality reports for exported references.
 
 default: `off`
 
-Use the extended biber 2.7 format for names with particles - only works in BibLaTeX 3.5 or later.
-This biblatex has a new (less ambiguous) way to store creator names. It's technically
-superior, but the LaTeX world moves slowly, so many people won't have it yet. But if you're an early adopter,
-you can enable it here
+Use the extended biber 2.7 format for names with particles - only works in BibLaTeX 3.5 or later. This biblatex has a new (less ambiguous) way to store creator names. It's technically superior, but the LaTeX world moves slowly, so many people won't have it yet. But if you're an early adopter, you can enable it here
 
 ## Journal abbreviations
 
@@ -168,11 +151,7 @@ If set, generates journal abbreviations on export using the Zotero journal abbre
 
 default: `On Change`
 
-Determines when [[automatic exports|Push-and-Pull-Export]] are kicked off. Having it disabled still marks
-auto-exports as needing updates, so when you re-enable it, those exports will start. On-change means exports
-happen whenever a reference in the export changes/is added/is removed. On idle does more or less what
-`Disabled` (that is, no exports but mark as needing changes), but will kick off exports when your computer is
-idle. You mostly want this if your computer is performance-constrained (aka slow).
+Determines when [[automatic exports|Push-and-Pull-Export]] are kicked off. Having it disabled still marks auto-exports as needing updates, so when you re-enable it, those exports will start. On-change means exports happen whenever a reference in the export changes/is added/is removed. On idle does more or less what `Disabled` (that is, no exports but mark as needing changes), but will kick off exports when your computer is idle. You mostly want this if your computer is performance-constrained (aka slow).
 
 Options:
 * Disabled
@@ -185,9 +164,7 @@ Options:
 
 default: `10`
 
-For those who are curious about what the "Clear/Generate BibTeX key" right-click options do, this will warn
-you if you are doing this on more than 10 (default) at the same time, to prevent your curiosity from changing
-all your citation keys at once.
+For those who are curious about what the "Clear/Generate BibTeX key" right-click options do, this will warn you if you are doing this on more than 10 (default) at the same time, to prevent your curiosity from changing all your citation keys at once.
 
 ### Postscript
 
@@ -205,8 +182,7 @@ All are prefixed with `extensions.zotero.translators.better-bibtex.` in the tabl
 
 default: `""`
 
-Select the style for auto-abbreviation. Only applicable to Juris-M; in Zotero, the style for automatic
-abbreviation is not configurable.
+Select the style for auto-abbreviation. Only applicable to Juris-M; in Zotero, the style for automatic abbreviation is not configurable.
 
 ### autoExportIdleWait
 
@@ -218,8 +194,7 @@ Number of seconds to wait after your system goes idle before kicking off auto-ex
 
 default: `5`
 
-How often the Better BibTeX database should be saved to disk. Defaults to once every 5 seconds. Note that
-your database is always saved when your computer goes idle, or when you exit Zotero.
+How often the Better BibTeX database should be saved to disk. Defaults to once every 5 seconds. Note that your database is always saved when your computer goes idle, or when you exit Zotero.
 
 ### csquotes
 
@@ -249,19 +224,32 @@ Support for ambiguous dates
 
 default: `off`
 
-If you're dead-set on ignoring both BibTeX/BibLaTeX best practice and the Zotero recommendations on title/sentence
-casing, set this preference to "true" to suppress [title casing for English references](Unnecessarily-complicated-BibTeX-output%3F#mapping-fields).
+If you're dead-set on ignoring both BibTeX/BibLaTeX best practice and the Zotero recommendations on title/sentence casing, set this preference to "true" to suppress [title casing for English references](Unnecessarily-complicated-BibTeX-output%3F#mapping-fields).
 
 ### itemObserverDelay
 
 default: `100`
 
-I've had reports where Zotero notifies extensions that references have changed, but if BBT then actually
-retrieves those same references, Zotero complains they "haven't been saved yet". Super. This preference sets
-the number of microseconds BBT should wait after being notified before acting on the changed references.
+I've had reports where Zotero notifies extensions that references have changed, but if BBT then actually retrieves those same references, Zotero complains they "haven't been saved yet". Super. This preference sets the number of microseconds BBT should wait after being notified before acting on the changed references.
 
 ### parseParticles
 
 default: `on`
 
 Name particle handling
+
+### scrubDatabase
+
+default: `off`
+
+Finds potential problems in the database and fixes those. This runs **extremely** slow at startup, don't unable this unless explicitly asked to.
+
+### lockedInit
+
+default: `on`
+
+BBT locks the UI during startup because I have been told in no uncertain terms I am not to touch the Zotero database before I get an all-clear from Zotero. This all-clear takes a fair amount of time. As BBT needs database access for generating keys, and *everything* in BBT depends on the keys being present, it is absolutely safest to make sure BBT initialization has completed before freeing the UI. I want to stress that during most of the lock-time, BBT is simply waiting for Zotero to complete its own initialization; try to do an export of any kind (not just BBT) or to import new references directly after Zotero has started and you'll notice that it may take a while before Zotero reacts. The lockout just puts a face on this hidden init, and prevents nasty race conditions between the BBT and Zotero initialization leading to unpredictable breakage occasionally.
+
+If you however cannot stand the lockout during startup and you want to live dangerously, you can turn this off and hope that no race conditions bite you. If you turn this on and experience problems, you are welcome to file a bug report and I will see what I can do, but be prepared for the answer to be "turn this back on for now".
+
+This is **EXPERIMENTAL** and this preference may disappear at any moment without notice.
