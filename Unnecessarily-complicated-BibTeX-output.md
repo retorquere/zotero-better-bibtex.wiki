@@ -74,13 +74,13 @@ convoluted ([#541](https://github.com/retorquere/zotero-better-bibtex/issues/541
 [#383](https://github.com/retorquere/zotero-better-bibtex/issues/383)). For example, here are some "interesting" cases
 that BBT has learned to deal with. Did you know that
 
-* `{\emph{Homo sapiens}}` does *not* case-protect `Homo sapiens`? It sure was a surprise to me.  So
-  `\emph{Homo sapiens}` will not be recapitalized by Bib(La)TeX, but`{\emph{Homo sapiens}}` *will*. So to get
+* `{\emph{Homo sapiens}}` *un*-case-protects `Homo sapiens`? It sure was a surprise to me.  So
+  `\emph{Homo sapiens}` is case-protected (will not be recapitalized by Bib(La)TeX), but `{\emph{Homo sapiens}}` *is not* case-protected so it *will* be recapitalized. So to get
   predictable behavior, this is written out as `{{\emph{Homo sapiens}}}`.
 * casing behavior over the *whole* reference field depends on [whether there's a slash-command at the first position](https://github.com/retorquere/zotero-better-bibtex/issues/541#issuecomment-240156274) of the title? 
 * [apparently](https://github.com/retorquere/zotero-better-bibtex/issues/541#issuecomment-240999396), to make sure that `Reading HLA Hart's: <i>The Concept of Law</i>` renders as expected means I have to output the astoundingly ugly `{Reading {{HLA Hart}}'s: {{{\emph{The Concept}}}}{\emph{ of }}{{{\emph{Law}}}}}`?
 
-The double-bracing is the only unambiguous rule I could could construct that consistently gets the rendered reference right (so far).
+The double-bracing is the only unambiguous rule I could construct that consistently gets the rendered reference right (so far).
 
 Bib(La)TeX provides a never-ending stream of edge cases, which BBT tries to decide algorithmically. I try to keep the resulting file as pretty as I can (I'm sensitive to the aesthetics myself), but the target is best described as "given reasonable input, generate well-rendering output", and reasonable-to-well-rendering in the BBT case will have to include "follows Zotero recommendations for storing references" and "prefer intent-preserving LaTeX over pretty-looking LaTeX".
 
