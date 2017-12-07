@@ -124,6 +124,7 @@ if ((Translator.BetterBibTeX || Translator.BetterBibLaTeX) && this.item.arXiv.id
 }
 ```
 
+<!--
 ## Custom field order
 
 Specify the ordering of the listing of fields in an exported Biblatex/Bibtex entry. Your postscript:
@@ -163,4 +164,4 @@ In Zotero when using an Export Format of Better Biblatex we'll get something lik
 </code></pre>
 
 Further details [Export to Biblatex/Bibtex. Custom field order. #512](https://github.com/retorquere/zotero-better-bibtex/issues/512).
-
+-->
