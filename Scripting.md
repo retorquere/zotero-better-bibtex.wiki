@@ -166,7 +166,7 @@ In Zotero when using an Export Format of Better Biblatex we'll get something lik
 Further details [Export to Biblatex/Bibtex. Custom field order. #512](https://github.com/retorquere/zotero-better-bibtex/issues/512).
 -->
 
-## Detect LaTeX math formulas
+## Detect and protect LaTeX math formulas
 
 ```
 if (Translator.BetterBibTeX && this.has.title) {
