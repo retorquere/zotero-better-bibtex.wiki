@@ -1,1 +1,1 @@
-content has moved to http://retorquere.github.io/zotero-better-bibtex/customized-exports/
+http://retorque.re/zotero-better-bibtex/exporting/customized-exports/
