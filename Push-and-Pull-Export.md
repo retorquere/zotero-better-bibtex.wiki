@@ -1,1 +1,1 @@
-content has moved to http://retorquere.github.io/zotero-better-bibtex/push-and-pull/
+content has moved to http://retorque.re/zotero-better-bibtex/exporting/
