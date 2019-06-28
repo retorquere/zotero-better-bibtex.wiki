@@ -1,1 +1,1 @@
-Content moved to https://retorque.re/zotero-better-bibtex/all-them-braces/
+Content moved to https://retorque.re/zotero-better-bibtex/support/faq/
