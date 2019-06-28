@@ -1,1 +1,1 @@
-content has moved to http://retorquere.github.io/zotero-better-bibtex/citation-keys/
+content has moved to http://retorque.re/zotero-better-bibtex/citing/
