@@ -1,1 +1,1 @@
-content has moved to http://retorquere.github.io/zotero-better-bibtex/installation/
+content has moved to http://retorque.re/zotero-better-bibtex/installation/
